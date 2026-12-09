@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "name": "IPTV-org Greece",
+      "url": "https://iptv-org.github.io/iptv/countries/gr.m3u"
+    }
+  ],
+  "minimum_height": 1080,
+  "keep_greek_below_minimum": true,
+  "probe_timeout_seconds": 15
+}
