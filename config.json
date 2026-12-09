@@ -2,10 +2,67 @@
   "sources": [
     {
       "name": "IPTV-org Greece",
-      "url": "https://iptv-org.github.io/iptv/countries/gr.m3u"
+      "url": "https://iptv-org.github.io/iptv/countries/gr.m3u",
+      "greek": true
+    },
+    {
+      "name": "IPTV-org documentaries",
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
+      "category": "Documentaries",
+      "limit": 40
+    },
+    {
+      "name": "IPTV-org sports",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "category": "Sports",
+      "limit": 40
+    },
+    {
+      "name": "IPTV-org movies",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "category": "Movies & series",
+      "limit": 40
+    },
+    {
+      "name": "IPTV-org news",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "category": "News",
+      "limit": 40
+    },
+    {
+      "name": "IPTV-org entertainment",
+      "url": "https://iptv-org.github.io/iptv/categories/entertainment.m3u",
+      "category": "Entertainment",
+      "limit": 40
+    },
+    {
+      "name": "IPTV-org music",
+      "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
+      "category": "Music",
+      "limit": 40
+    },
+    {
+      "name": "IPTV-org kids",
+      "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
+      "category": "Children",
+      "limit": 40
     }
   ],
   "minimum_height": 1080,
   "keep_greek_below_minimum": true,
-  "probe_timeout_seconds": 15
+  "duplicate_handling": "fallback",
+  "categories": [
+    "Greek national",
+    "Greek regional",
+    "Sports",
+    "Documentaries",
+    "Movies & series",
+    "News",
+    "Entertainment",
+    "Music",
+    "Children"
+  ],
+  "validation_hours": 24,
+  "probe_timeout_seconds": 15,
+  "workers": 8
 }
