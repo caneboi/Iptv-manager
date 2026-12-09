@@ -51,8 +51,8 @@ def group(rows, cfg):
         result.append(dict(id=key,greek=greek,primary=eligible[0] if eligible else None,variants=variants))
     return result
 
-def playlist(rows):
-    lines = ["#EXTM3U"]
+def playlist(rows, epg_url=""):
+    lines = [f'#EXTM3U x-tvg-url="{epg_url}"' if epg_url else "#EXTM3U"]
     def clean(s):
         return str(s).replace('"',"").replace("\n","").replace("\r","")
     for row in rows:
@@ -61,6 +61,13 @@ def playlist(rows):
 
 def main():
     cfg=json.loads(Path("config.json").read_text())
+    prefs=json.loads(Path("preferences.json").read_text())
+    metadata={}
+    try:
+        with urllib.request.urlopen("https://iptv-org.github.io/api/channels.json",timeout=30) as response:
+            metadata={x["id"].casefold():x for x in json.load(response)}
+    except (OSError,ValueError,KeyError) as e:
+        print("Metadata unavailable:",e)
     rows=[]
     for source in cfg["sources"]:
         with urllib.request.urlopen(source["url"],timeout=30) as response:
@@ -74,7 +81,17 @@ def main():
             unique[key]=row
     with concurrent.futures.ThreadPoolExecutor(max_workers=cfg["workers"]) as pool:
         checked=list(pool.map(lambda row:probe(row,cfg["probe_timeout_seconds"]),unique.values()))
+    for row in checked:
+        m=metadata.get(row["id"].split("@")[0].casefold(),{})
+        row["country"]=m.get("country") or ""
+        row["languages"]=m.get("languages") or []
+        if row["greek"] and m.get("broadcast_area") and any(a.startswith(("s/","c/")) for a in m["broadcast_area"]):
+            row["category"]="Greek regional"
     inventory=group(checked,cfg)
+    for g in inventory:
+        if g["id"] in prefs.get("excluded_ids",[]):
+            g["primary"]=None
+            g["excluded"]=True
     primary=[g["primary"] for g in inventory if g["primary"]]
     primary.sort(key=lambda r:(not r["greek"],r["category"],r["name"].casefold()))
     for r in primary:
@@ -85,7 +102,7 @@ def main():
     out.mkdir(exist_ok=True)
     (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
     for name, entries in [("main",primary),("fhd",[r for r in primary if r["height"]>=1080]),("uhd",[r for r in primary if r["height"]>=2160])]:
-        (out/(name+".m3u")).write_text(playlist(entries),encoding="utf-8")
+        (out/(name+".m3u")).write_text(playlist(entries,prefs.get("epg_url","")),encoding="utf-8")
     print(f"Checked {len(checked)} streams; selected {len(primary)} channels")
 
 if __name__=="__main__":
