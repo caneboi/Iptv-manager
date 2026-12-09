@@ -17,7 +17,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -39,7 +41,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UA",
+        "languages": []
       }
     ]
   },
@@ -59,7 +63,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -81,7 +87,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -103,7 +111,9 @@
         "width": 528,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "VE",
+        "languages": []
       }
     ]
   },
@@ -123,7 +133,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CL",
+        "languages": []
       }
     ]
   },
@@ -145,28 +157,16 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
   {
     "id": "13festival.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Festival (1080p)",
-      "id": "13Festival.cl@SD",
-      "logo": "https://i.imgur.com/Ymk6j5o.png",
-      "greek": false,
-      "category": "Music",
-      "source": "IPTV-org music",
-      "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Festival (1080p)",
@@ -176,33 +176,19 @@
         "category": "Music",
         "source": "IPTV-org music",
         "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 30.0,
-        "codec": "h264",
-        "bitrate": 0
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "CL",
+        "languages": []
       }
     ]
   },
   {
     "id": "13kids.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Kids (1080p)",
-      "id": "13Kids.cl@SD",
-      "logo": "https://i.imgur.com/8WJUbSD.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Kids (1080p)",
@@ -212,12 +198,12 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 30.0,
-        "codec": "h264",
-        "bitrate": 0
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "CL",
+        "languages": []
       }
     ]
   },
@@ -237,7 +223,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CL",
+      "languages": []
     },
     "variants": [
       {
@@ -253,7 +241,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CL",
+        "languages": []
       }
     ]
   },
@@ -275,7 +265,9 @@
         "width": 426,
         "fps": 15.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TH",
+        "languages": []
       }
     ]
   },
@@ -295,7 +287,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -317,7 +311,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DE",
+        "languages": []
       }
     ]
   },
@@ -337,7 +333,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -357,7 +355,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ZA",
+        "languages": []
       }
     ]
   },
@@ -377,7 +377,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -397,7 +399,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "hevc",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SK",
+      "languages": []
     },
     "variants": [
       {
@@ -413,7 +417,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "hevc",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SK",
+        "languages": []
       }
     ]
   },
@@ -435,7 +441,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IR",
+        "languages": []
       }
     ]
   },
@@ -457,7 +465,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AR",
+        "languages": []
       }
     ]
   },
@@ -479,7 +489,9 @@
         "width": 720,
         "fps": 59.94005994005994,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CL",
+        "languages": []
       }
     ]
   },
@@ -501,7 +513,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -521,7 +535,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -543,7 +559,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -565,7 +583,9 @@
         "width": 1280,
         "fps": 23.976023976023978,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -587,7 +607,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UA",
+        "languages": []
       }
     ]
   },
@@ -607,7 +629,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KZ",
+        "languages": []
       }
     ]
   },
@@ -629,7 +653,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -651,7 +677,9 @@
         "width": 640,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -671,7 +699,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TR",
+        "languages": []
       }
     ]
   },
@@ -691,7 +721,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -711,7 +743,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 2926792
+      "bitrate": 3525796,
+      "country": "LT",
+      "languages": []
     },
     "variants": [
       {
@@ -727,7 +761,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 2926792
+        "bitrate": 3525796,
+        "country": "LT",
+        "languages": []
       }
     ]
   },
@@ -747,7 +783,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -769,7 +807,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -791,7 +831,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -811,7 +853,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -831,7 +875,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -853,7 +899,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -875,7 +923,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -897,7 +947,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -919,7 +971,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -939,7 +993,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KG",
+        "languages": []
       }
     ]
   },
@@ -959,7 +1015,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KG",
+        "languages": []
       }
     ]
   },
@@ -979,14 +1037,32 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TR",
+        "languages": []
       }
     ]
   },
   {
     "id": "360news.ru",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "360° News (1080p)",
+      "id": "360News.ru@SD",
+      "logo": "https://i.imgur.com/YXDeX8q.png",
+      "greek": false,
+      "category": "News",
+      "source": "IPTV-org news",
+      "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
+    },
     "variants": [
       {
         "name": "360° News (1080p)",
@@ -996,10 +1072,14 @@
         "category": "News",
         "source": "IPTV-org news",
         "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -1021,7 +1101,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "NL",
+        "languages": []
       }
     ]
   },
@@ -1041,7 +1123,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -1063,7 +1147,9 @@
         "width": 640,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -1085,7 +1171,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -1107,7 +1195,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -1127,7 +1217,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -1147,7 +1239,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -1167,7 +1261,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -1187,14 +1283,32 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
   {
     "id": "3catinfo.es",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "3CatInfo (1080p)",
+      "id": "3CatInfo.es@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png",
+      "greek": false,
+      "category": "News",
+      "source": "IPTV-org news",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "ES",
+      "languages": []
+    },
     "variants": [
       {
         "name": "3CatInfo (1080p)",
@@ -1204,10 +1318,14 @@
         "category": "News",
         "source": "IPTV-org news",
         "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -1227,7 +1345,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PY",
+        "languages": []
       }
     ]
   },
@@ -1247,7 +1367,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -1263,7 +1385,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -1285,7 +1409,9 @@
         "width": 720,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PL",
+        "languages": []
       }
     ]
   },
@@ -1305,7 +1431,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PL",
+        "languages": []
       }
     ]
   },
@@ -1325,7 +1453,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PL",
+        "languages": []
       }
     ]
   },
@@ -1345,7 +1475,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "FR",
+      "languages": []
     },
     "variants": [
       {
@@ -1361,7 +1493,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -1383,7 +1517,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -1401,11 +1537,13 @@
         "source": "IPTV-org news",
         "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
         "status": "ok",
-        "height": 0,
-        "width": 0,
-        "fps": 0,
+        "height": 576,
+        "width": 1024,
+        "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -1427,7 +1565,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TR",
+        "languages": []
       }
     ]
   },
@@ -1449,7 +1589,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -1471,7 +1613,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -1493,7 +1637,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CA",
+        "languages": []
       }
     ]
   },
@@ -1513,7 +1659,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1529,7 +1677,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1549,7 +1699,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1565,7 +1717,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1585,7 +1739,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1601,7 +1757,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1621,7 +1779,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1637,7 +1797,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1657,7 +1819,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MM",
+        "languages": []
       }
     ]
   },
@@ -1677,7 +1841,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1693,7 +1859,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1713,7 +1881,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1729,7 +1899,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1749,7 +1921,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IL",
+      "languages": []
     },
     "variants": [
       {
@@ -1765,7 +1939,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -1785,7 +1961,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DK",
+        "languages": []
       }
     ]
   },
@@ -1805,7 +1983,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -1827,7 +2007,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -1847,7 +2029,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IN",
+      "languages": []
     },
     "variants": [
       {
@@ -1863,7 +2047,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -1883,7 +2069,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IT",
+      "languages": []
     },
     "variants": [
       {
@@ -1899,7 +2087,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -1921,7 +2111,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -1941,7 +2133,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BG",
+        "languages": []
       }
     ]
   },
@@ -1961,7 +2155,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IT",
+      "languages": []
     },
     "variants": [
       {
@@ -1977,7 +2173,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -1999,7 +2197,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CI",
+        "languages": []
       }
     ]
   },
@@ -2019,7 +2219,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -2041,7 +2243,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -2059,11 +2263,13 @@
         "source": "IPTV-org music",
         "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
         "status": "ok",
-        "height": 240,
-        "width": 424,
+        "height": 576,
+        "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2083,7 +2289,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2105,7 +2313,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2127,7 +2337,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CR",
+        "languages": []
       }
     ]
   },
@@ -2147,7 +2359,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -2169,7 +2383,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2191,7 +2407,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2213,7 +2431,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2233,7 +2453,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -2255,7 +2477,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SX",
+        "languages": []
       }
     ]
   },
@@ -2277,7 +2501,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2297,7 +2523,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -2317,7 +2545,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -2337,7 +2567,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IN",
+      "languages": []
     },
     "variants": [
       {
@@ -2353,7 +2585,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2373,7 +2607,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IN",
+      "languages": []
     },
     "variants": [
       {
@@ -2389,7 +2625,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2409,7 +2647,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2429,7 +2669,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IN",
+      "languages": []
     },
     "variants": [
       {
@@ -2445,7 +2687,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2465,7 +2709,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2487,7 +2733,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -2507,7 +2755,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AR",
+        "languages": []
       }
     ]
   },
@@ -2527,7 +2777,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "PY",
+      "languages": []
     },
     "variants": [
       {
@@ -2543,7 +2795,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PY",
+        "languages": []
       }
     ]
   },
@@ -2565,7 +2819,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AL",
+        "languages": []
       }
     ]
   },
@@ -2587,7 +2843,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SN",
+        "languages": []
       }
     ]
   },
@@ -2607,7 +2865,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -2629,14 +2889,32 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
   {
     "id": "aaryaatv.in",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "Aaryaa TV (1080p)",
+      "id": "AaryaaTV.in@SD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png",
+      "greek": false,
+      "category": "Music",
+      "source": "IPTV-org music",
+      "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "IN",
+      "languages": []
+    },
     "variants": [
       {
         "name": "Aaryaa TV (1080p)",
@@ -2646,10 +2924,14 @@
         "category": "Music",
         "source": "IPTV-org music",
         "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -2669,7 +2951,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -2691,7 +2975,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -2713,7 +2999,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -2730,10 +3018,14 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://c.mjh.nz/abc-kids.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 720,
+        "width": 1280,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -2750,10 +3042,14 @@
         "category": "Entertainment",
         "source": "IPTV-org entertainment",
         "url": "https://c.mjh.nz/abc-tv-plus.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 720,
+        "width": 1280,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "AU",
+        "languages": []
       }
     ]
   },
@@ -2773,7 +3069,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SA",
+        "languages": []
       }
     ]
   },
@@ -2793,7 +3091,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "VE",
+        "languages": []
       }
     ]
   },
@@ -2815,7 +3115,9 @@
         "width": 560,
         "fps": 24.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2835,7 +3137,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -2851,7 +3155,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2873,7 +3179,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "mpeg2video",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RO",
+        "languages": []
       }
     ]
   },
@@ -2895,7 +3203,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "mpeg2video",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RO",
+        "languages": []
       }
     ]
   },
@@ -2915,7 +3225,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -2931,7 +3243,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2953,7 +3267,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RO",
+        "languages": []
       }
     ]
   },
@@ -2975,7 +3291,9 @@
         "width": 720,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -2997,7 +3315,9 @@
         "width": 720,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "Ace TV KCKS-LD (720p)",
@@ -3012,7 +3332,9 @@
         "width": 720,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -3032,7 +3354,9 @@
       "width": 720,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -3048,7 +3372,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -3070,7 +3396,9 @@
         "width": 1280,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -3090,7 +3418,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -3106,7 +3436,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -3128,7 +3460,9 @@
         "width": 960,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -3148,7 +3482,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -3164,7 +3500,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -3186,7 +3524,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ES",
+        "languages": []
       }
     ]
   },
@@ -3206,7 +3546,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UG",
+        "languages": []
       }
     ]
   },
@@ -3226,7 +3568,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BJ",
+        "languages": []
       }
     ]
   },
@@ -3248,7 +3592,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "Adrenalina Pura TV Brazil",
@@ -3263,7 +3609,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -3283,7 +3631,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DE",
+        "languages": []
       }
     ]
   },
@@ -3305,7 +3655,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -3325,7 +3677,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "DE",
+      "languages": []
     },
     "variants": [
       {
@@ -3341,7 +3695,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DE",
+        "languages": []
       }
     ]
   },
@@ -3361,7 +3717,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -3381,7 +3739,9 @@
       "width": 1920,
       "fps": 59.94005994005994,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -3397,7 +3757,9 @@
         "width": 1920,
         "fps": 59.94005994005994,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "A&E Latin America Brazil (720p)",
@@ -3412,7 +3774,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -3432,7 +3796,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -3448,7 +3814,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -3468,7 +3836,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CL",
+        "languages": []
       }
     ]
   },
@@ -3488,7 +3858,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IQ",
+      "languages": []
     },
     "variants": [
       {
@@ -3504,7 +3876,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IQ",
+        "languages": []
       }
     ]
   },
@@ -3524,7 +3898,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IQ",
+      "languages": []
     },
     "variants": [
       {
@@ -3540,7 +3916,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IQ",
+        "languages": []
       }
     ]
   },
@@ -3560,7 +3938,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CA",
+        "languages": []
       }
     ]
   },
@@ -3580,7 +3960,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SA",
+      "languages": []
     },
     "variants": [
       {
@@ -3596,7 +3978,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SA",
+        "languages": []
       }
     ]
   },
@@ -3618,7 +4002,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IR",
+        "languages": []
       }
     ]
   },
@@ -3640,7 +4026,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IR",
+        "languages": []
       }
     ]
   },
@@ -3660,7 +4048,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "FR",
+      "languages": []
     },
     "variants": [
       {
@@ -3676,7 +4066,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -3696,7 +4088,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "UK",
+      "languages": []
     },
     "variants": [
       {
@@ -3712,7 +4106,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -3732,7 +4128,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "LB",
+      "languages": []
     },
     "variants": [
       {
@@ -3748,7 +4146,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "LB",
+        "languages": []
       }
     ]
   },
@@ -3768,7 +4168,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "TR",
+      "languages": []
     },
     "variants": [
       {
@@ -3784,7 +4186,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TR",
+        "languages": []
       }
     ]
   },
@@ -3804,7 +4208,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -3820,7 +4226,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -3842,7 +4250,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "FR",
+        "languages": []
       }
     ]
   },
@@ -3864,7 +4274,9 @@
         "width": 1280,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KE",
+        "languages": []
       }
     ]
   },
@@ -3886,7 +4298,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -3906,7 +4320,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "AE",
+      "languages": []
     },
     "variants": [
       {
@@ -3922,7 +4338,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AE",
+        "languages": []
       }
     ]
   },
@@ -3942,7 +4360,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "AL",
+      "languages": []
     },
     "variants": [
       {
@@ -3958,7 +4378,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AL",
+        "languages": []
       }
     ]
   },
@@ -3978,7 +4400,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PY",
+        "languages": []
       }
     ]
   },
@@ -3998,7 +4422,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BO",
+        "languages": []
       }
     ]
   },
@@ -4018,7 +4444,9 @@
       "width": 1024,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -4034,7 +4462,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -4054,7 +4484,9 @@
       "width": 1280,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -4070,7 +4502,9 @@
         "width": 1280,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -4090,7 +4524,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CY",
+        "languages": []
       }
     ]
   },
@@ -4112,7 +4548,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IQ",
+        "languages": []
       }
     ]
   },
@@ -4132,7 +4570,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "QA",
+        "languages": []
       }
     ]
   },
@@ -4152,7 +4592,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CM",
+      "languages": []
     },
     "variants": [
       {
@@ -4168,7 +4610,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CM",
+        "languages": []
       }
     ]
   },
@@ -4190,7 +4634,9 @@
         "width": 720,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -4210,7 +4656,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4230,7 +4678,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -4246,7 +4696,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -4268,7 +4720,9 @@
         "width": 1280,
         "fps": 20.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "AR",
+        "languages": []
       }
     ]
   },
@@ -4288,7 +4742,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "AMC Europe Czech Republic",
@@ -4301,7 +4757,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "AMC Europe Hungary",
@@ -4314,7 +4772,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "AMC Europe Romania (576i)",
@@ -4327,7 +4787,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -4347,7 +4809,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "AMC Latin America Brazil (720p)",
@@ -4360,7 +4824,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4380,7 +4846,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -4396,7 +4864,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4416,7 +4886,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4436,7 +4908,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4456,7 +4930,9 @@
       "width": 1920,
       "fps": 59.94005994005994,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -4472,7 +4948,9 @@
         "width": 1920,
         "fps": 59.94005994005994,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4492,7 +4970,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4512,7 +4992,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -4528,7 +5010,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4548,7 +5032,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "DZ",
+      "languages": []
     },
     "variants": [
       {
@@ -4564,7 +5050,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DZ",
+        "languages": []
       }
     ]
   },
@@ -4584,7 +5072,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IN",
+      "languages": []
     },
     "variants": [
       {
@@ -4600,7 +5090,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -4620,7 +5112,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4640,7 +5134,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4660,7 +5156,9 @@
       "width": 1920,
       "fps": 59.94005994005994,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -4676,7 +5174,9 @@
         "width": 1920,
         "fps": 59.94005994005994,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4696,7 +5196,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -4712,7 +5214,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "Animal Planet Latin America (1080p)",
@@ -4725,7 +5229,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -4747,7 +5253,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "hevc",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -4769,7 +5277,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "hevc",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IN",
+        "languages": []
       }
     ]
   },
@@ -4789,7 +5299,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -4811,7 +5323,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RO",
+        "languages": []
       }
     ]
   },
@@ -4833,7 +5347,9 @@
         "width": 854,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RO",
+        "languages": []
       }
     ]
   },
@@ -4853,7 +5369,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4873,7 +5391,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
     },
     "variants": [
       {
@@ -4889,7 +5409,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4911,7 +5433,9 @@
         "width": 1920,
         "fps": 24.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4928,12 +5452,12 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
-        "status": "ok",
-        "height": 1024,
-        "width": 1920,
-        "fps": 24.0,
-        "codec": "h264",
-        "bitrate": 0
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -4953,7 +5477,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PK",
+        "languages": []
       }
     ]
   },
@@ -4973,7 +5499,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "UZ",
+      "languages": []
     },
     "variants": [
       {
@@ -4989,7 +5517,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UZ",
+        "languages": []
       }
     ]
   },
@@ -5011,7 +5541,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5031,7 +5563,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "HU",
+        "languages": []
       }
     ]
   },
@@ -5051,7 +5585,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "hevc",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SK",
+      "languages": []
     },
     "variants": [
       {
@@ -5067,7 +5603,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "hevc",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SK",
+        "languages": []
       }
     ]
   },
@@ -5087,7 +5625,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SI",
+        "languages": []
       }
     ]
   },
@@ -5107,7 +5647,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SK",
+        "languages": []
       }
     ]
   },
@@ -5127,7 +5669,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MK",
+        "languages": []
       }
     ]
   },
@@ -5147,7 +5691,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MK",
+        "languages": []
       }
     ]
   },
@@ -5167,7 +5713,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MK",
+        "languages": []
       }
     ]
   },
@@ -5189,7 +5737,9 @@
         "width": 704,
         "fps": 25.0,
         "codec": "mpeg2video",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MA",
+        "languages": []
       }
     ]
   },
@@ -5209,7 +5759,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
     },
     "variants": [
       {
@@ -5225,7 +5777,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -5242,12 +5796,12 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 25.0,
-        "codec": "h264",
-        "bitrate": 0
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "IL",
+        "languages": []
       }
     ]
   },
@@ -5267,7 +5821,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "VE",
+      "languages": []
     },
     "variants": [
       {
@@ -5283,7 +5839,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "VE",
+        "languages": []
       }
     ]
   },
@@ -5303,7 +5861,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SA",
+      "languages": []
     },
     "variants": [
       {
@@ -5319,7 +5879,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SA",
+        "languages": []
       }
     ]
   },
@@ -5337,11 +5899,13 @@
         "source": "IPTV-org documentaries",
         "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
         "status": "ok",
-        "height": 720,
-        "width": 1280,
+        "height": 240,
+        "width": 426,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SA",
+        "languages": []
       }
     ]
   },
@@ -5361,7 +5925,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "TR",
+      "languages": []
     },
     "variants": [
       {
@@ -5377,7 +5943,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TR",
+        "languages": []
       }
     ]
   },
@@ -5397,7 +5965,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -5417,7 +5987,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -5433,7 +6005,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -5453,7 +6027,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SA",
+      "languages": []
     },
     "variants": [
       {
@@ -5469,7 +6045,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SA",
+        "languages": []
       }
     ]
   },
@@ -5489,7 +6067,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SE",
+      "languages": []
     },
     "variants": [
       {
@@ -5505,7 +6085,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SE",
+        "languages": []
       }
     ]
   },
@@ -5527,7 +6109,9 @@
         "width": 854,
         "fps": 23.976023976023978,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5547,7 +6131,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "DE",
+      "languages": []
     },
     "variants": [
       {
@@ -5563,7 +6149,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DE",
+        "languages": []
       }
     ]
   },
@@ -5585,7 +6173,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DE",
+        "languages": []
       }
     ]
   },
@@ -5607,7 +6197,9 @@
         "width": 1216,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SE",
+        "languages": []
       }
     ]
   },
@@ -5629,7 +6221,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5647,11 +6241,13 @@
         "source": "IPTV-org kids",
         "url": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8",
         "status": "ok",
-        "height": 684,
-        "width": 1216,
-        "fps": 30.0,
+        "height": 0,
+        "width": 0,
+        "fps": 0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5671,7 +6267,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SV",
+        "languages": []
       }
     ]
   },
@@ -5691,7 +6289,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MX",
+        "languages": []
       }
     ]
   },
@@ -5711,7 +6311,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "MX",
+        "languages": []
       }
     ]
   },
@@ -5731,7 +6333,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -5747,7 +6351,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "BabyFirst Spanish (1080p)",
@@ -5762,7 +6368,9 @@
         "width": 544,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5782,7 +6390,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -5798,7 +6408,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5820,7 +6432,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -5840,7 +6454,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "BabyTV Turkiye [Geo-blocked]",
@@ -5853,7 +6469,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -5873,7 +6491,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -5889,7 +6509,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -5911,7 +6533,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BH",
+        "languages": []
       }
     ]
   },
@@ -5933,7 +6557,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BH",
+        "languages": []
       }
     ]
   },
@@ -5953,7 +6579,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KZ",
+        "languages": []
       },
       {
         "name": "Balapan HD (1080p)",
@@ -5966,14 +6594,32 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KZ",
+        "languages": []
       }
     ]
   },
   {
     "id": "balapaninternational.kz",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "Balapan International (1080p)",
+      "id": "BalapanInternational.kz@SD",
+      "logo": "https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",
+      "greek": false,
+      "category": "Children",
+      "source": "IPTV-org kids",
+      "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "KZ",
+      "languages": []
+    },
     "variants": [
       {
         "name": "Balapan International (1080p)",
@@ -5983,10 +6629,14 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "KZ",
+        "languages": []
       }
     ]
   },
@@ -6006,7 +6656,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BR",
+        "languages": []
       }
     ]
   },
@@ -6026,7 +6678,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6042,7 +6696,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6062,7 +6718,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6078,7 +6736,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6098,7 +6758,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6114,7 +6776,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6134,7 +6798,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "BBC Earth Hungary",
@@ -6147,7 +6813,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "BBC Earth Romania (576i)",
@@ -6160,7 +6828,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "BBC Earth Turkiye",
@@ -6173,7 +6843,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       },
       {
         "name": "BBC Earth US (1080p)",
@@ -6186,7 +6858,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -6206,7 +6880,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -6226,7 +6902,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -6246,7 +6924,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "QA",
+        "languages": []
       }
     ]
   },
@@ -6266,7 +6946,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "TR",
+        "languages": []
       }
     ]
   },
@@ -6288,7 +6970,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "QA",
+        "languages": []
       }
     ]
   },
@@ -6310,7 +6994,9 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "QA",
+        "languages": []
       }
     ]
   },
@@ -6330,7 +7016,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "IT",
+      "languages": []
     },
     "variants": [
       {
@@ -6346,7 +7034,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "IT",
+        "languages": []
       }
     ]
   },
@@ -6366,7 +7056,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BJ",
+        "languages": []
       }
     ]
   },
@@ -6386,7 +7078,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6402,7 +7096,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6422,7 +7118,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "KG",
+        "languages": []
       }
     ]
   },
@@ -6442,7 +7140,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "ID",
+        "languages": []
       }
     ]
   },
@@ -6462,7 +7162,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
     },
     "variants": [
       {
@@ -6478,7 +7180,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       },
       {
         "name": "Bloomberg Originals SD (1080p)",
@@ -6493,7 +7197,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -6513,7 +7219,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6535,7 +7243,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "DE",
+        "languages": []
       }
     ]
   },
@@ -6557,7 +7267,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -6579,7 +7291,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -6599,7 +7313,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -6621,7 +7337,9 @@
         "width": 1600,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "PL",
+        "languages": []
       }
     ]
   },
@@ -6641,7 +7359,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "NL",
+        "languages": []
       }
     ]
   },
@@ -6661,7 +7381,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6681,7 +7403,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CN",
+      "languages": []
     },
     "variants": [
       {
@@ -6697,7 +7421,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6717,7 +7443,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6733,7 +7461,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6755,7 +7485,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6775,7 +7507,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CN",
+      "languages": []
     },
     "variants": [
       {
@@ -6791,7 +7525,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6811,7 +7547,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6827,7 +7565,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6847,7 +7587,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CN",
+      "languages": []
     },
     "variants": [
       {
@@ -6863,7 +7605,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6883,7 +7627,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CN",
+      "languages": []
     },
     "variants": [
       {
@@ -6899,7 +7645,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6919,7 +7667,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CN",
+      "languages": []
     },
     "variants": [
       {
@@ -6935,7 +7685,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -6955,7 +7707,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -6971,7 +7725,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -6991,7 +7747,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
     },
     "variants": [
       {
@@ -7007,7 +7765,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -7027,7 +7787,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "CN",
+      "languages": []
     },
     "variants": [
       {
@@ -7043,7 +7805,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -7063,7 +7827,9 @@
       "width": 1920,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "SG",
+      "languages": []
     },
     "variants": [
       {
@@ -7079,7 +7845,9 @@
         "width": 1920,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "SG",
+        "languages": []
       }
     ]
   },
@@ -7099,7 +7867,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CN",
+        "languages": []
       }
     ]
   },
@@ -7119,7 +7889,9 @@
       "width": 1280,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7135,7 +7907,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7155,7 +7929,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
       }
     ]
   },
@@ -7175,7 +7951,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7191,7 +7969,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7211,7 +7991,9 @@
       "width": 720,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "UK",
+      "languages": []
     },
     "variants": [
       {
@@ -7227,7 +8009,9 @@
         "width": 720,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -7247,7 +8031,9 @@
       "width": 1920,
       "fps": 0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7263,14 +8049,32 @@
         "width": 1920,
         "fps": 0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
   {
     "id": "egnatiatv.gr",
     "greek": true,
-    "primary": null,
+    "primary": {
+      "name": "Egnatia TV (576p)",
+      "id": "EgnatiaTV.gr@SD",
+      "logo": "https://i.imgur.com/zuyYIca.png",
+      "greek": true,
+      "category": "Greek national",
+      "source": "IPTV-org Greece",
+      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
+      "status": "ok",
+      "height": 576,
+      "width": 1024,
+      "fps": 50.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
+    },
     "variants": [
       {
         "name": "Egnatia TV (576p)",
@@ -7280,10 +8084,14 @@
         "category": "Greek national",
         "source": "IPTV-org Greece",
         "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
+        "status": "ok",
+        "height": 576,
+        "width": 1024,
+        "fps": 50.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7303,7 +8111,9 @@
       "width": 1280,
       "fps": 29.97002997002997,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7319,7 +8129,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7339,7 +8151,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7355,7 +8169,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7375,7 +8191,9 @@
       "width": 854,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7391,7 +8209,9 @@
         "width": 854,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7411,7 +8231,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7431,7 +8253,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7447,7 +8271,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7467,7 +8293,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5074501
+      "bitrate": 4813531,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7483,7 +8311,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5074501
+        "bitrate": 4813531,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7503,7 +8333,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7523,7 +8355,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5920926
+      "bitrate": 5966613,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7539,7 +8373,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5920926
+        "bitrate": 5966613,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7559,7 +8395,9 @@
       "width": 768,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7575,7 +8413,9 @@
         "width": 768,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7595,7 +8435,9 @@
       "width": 720,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7611,43 +8453,31 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
   {
     "id": "farostv2.gr",
     "greek": true,
-    "primary": {
-      "name": "Faros TV2 [Geo-blocked] (480p)",
-      "id": "FarosTV2.gr@SD",
-      "logo": "https://i.imgur.com/7xtz1Jo.png",
-      "greek": true,
-      "category": "Greek national",
-      "source": "IPTV-org Greece",
-      "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-      "status": "ok",
-      "height": 480,
-      "width": 854,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
-        "name": "Faros TV2 [Geo-blocked] (480p)",
+        "name": "Faros TV2 (480p) [Geo-blocked]",
         "id": "FarosTV2.gr@SD",
         "logo": "https://i.imgur.com/7xtz1Jo.png",
         "greek": true,
         "category": "Greek national",
         "source": "IPTV-org Greece",
         "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-        "status": "ok",
-        "height": 480,
-        "width": 854,
-        "fps": 25.0,
-        "codec": "h264",
-        "bitrate": 0
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7667,7 +8497,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7683,7 +8515,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7703,7 +8537,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7719,7 +8555,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7739,7 +8577,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 4966108
+      "bitrate": 5016072,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7755,7 +8595,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 4966108
+        "bitrate": 5016072,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7775,7 +8617,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "UK",
+      "languages": []
     },
     "variants": [
       {
@@ -7791,7 +8635,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "UK",
+        "languages": []
       }
     ]
   },
@@ -7811,7 +8657,9 @@
       "width": 1280,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7827,7 +8675,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7847,7 +8697,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7863,7 +8715,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7883,7 +8737,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7899,7 +8755,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7919,7 +8777,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7935,7 +8795,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7955,7 +8817,9 @@
       "width": 1280,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -7971,7 +8835,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -7991,7 +8857,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8007,7 +8875,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8027,7 +8897,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8043,7 +8915,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8063,7 +8937,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8079,7 +8955,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8099,7 +8977,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8119,7 +8999,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8139,7 +9021,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8155,7 +9039,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8175,7 +9061,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8191,7 +9079,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8211,7 +9101,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8227,7 +9119,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8247,7 +9141,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8263,7 +9159,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8283,7 +9181,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8299,7 +9199,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8321,7 +9223,9 @@
         "width": 1280,
         "fps": 29.97002997002997,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "CR",
+        "languages": []
       }
     ]
   },
@@ -8341,7 +9245,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8357,7 +9263,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8377,7 +9285,9 @@
       "width": 1280,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8393,7 +9303,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8413,7 +9325,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8429,7 +9343,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8437,7 +9353,7 @@
     "id": "playtv.gr",
     "greek": true,
     "primary": {
-      "name": "Play TV (Greece) [Not 24/7] (360p)",
+      "name": "Play TV (Greece) [Not 24/7] (372p)",
       "id": "PlayTV.gr@SD",
       "logo": "https://i.imgur.com/JWFOYuD.png",
       "greek": true,
@@ -8445,15 +9361,17 @@
       "source": "IPTV-org Greece",
       "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
       "status": "ok",
-      "height": 360,
-      "width": 640,
-      "fps": 25.0,
+      "height": 372,
+      "width": 854,
+      "fps": 24.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
-        "name": "Play TV (Greece) [Not 24/7] (360p)",
+        "name": "Play TV (Greece) [Not 24/7] (372p)",
         "id": "PlayTV.gr@SD",
         "logo": "https://i.imgur.com/JWFOYuD.png",
         "greek": true,
@@ -8461,11 +9379,13 @@
         "source": "IPTV-org Greece",
         "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
         "status": "ok",
-        "height": 360,
-        "width": 640,
-        "fps": 25.0,
+        "height": 372,
+        "width": 854,
+        "fps": 24.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8487,7 +9407,9 @@
         "width": 1280,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "BR",
+        "languages": []
       }
     ]
   },
@@ -8507,7 +9429,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8523,7 +9447,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8541,9 +9467,11 @@
       "status": "ok",
       "height": 720,
       "width": 1280,
-      "fps": 23.976023976023978,
+      "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8557,9 +9485,11 @@
         "status": "ok",
         "height": 720,
         "width": 1280,
-        "fps": 23.976023976023978,
+        "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8579,7 +9509,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
     },
     "variants": [
       {
@@ -8595,7 +9527,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "RU",
+        "languages": []
       }
     ]
   },
@@ -8603,7 +9537,7 @@
     "id": "reloadplay.gr",
     "greek": true,
     "primary": {
-      "name": "Reload Play (720p)",
+      "name": "Reload Play (676p)",
       "id": "ReloadPlay.gr@SD",
       "logo": "https://i.imgur.com/TZUsA2W.jpg",
       "greek": true,
@@ -8611,15 +9545,17 @@
       "source": "IPTV-org Greece",
       "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
       "status": "ok",
-      "height": 720,
+      "height": 676,
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
-        "name": "Reload Play (720p)",
+        "name": "Reload Play (676p)",
         "id": "ReloadPlay.gr@SD",
         "logo": "https://i.imgur.com/TZUsA2W.jpg",
         "greek": true,
@@ -8627,11 +9563,13 @@
         "source": "IPTV-org Greece",
         "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
         "status": "ok",
-        "height": 720,
+        "height": 676,
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8651,7 +9589,9 @@
       "width": 720,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8667,7 +9607,9 @@
         "width": 720,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8687,7 +9629,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8703,7 +9647,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8723,7 +9669,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8739,7 +9687,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8759,7 +9709,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8775,7 +9727,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8795,7 +9749,9 @@
       "width": 1920,
       "fps": 30.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8811,7 +9767,9 @@
         "width": 1920,
         "fps": 30.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8831,7 +9789,9 @@
         "status": "unverified",
         "height": 0,
         "fps": 0,
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8851,7 +9811,9 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8867,7 +9829,9 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8887,7 +9851,9 @@
       "width": 1280,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8903,7 +9869,9 @@
         "width": 1280,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8923,7 +9891,9 @@
       "width": 1280,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8939,7 +9909,9 @@
         "width": 1280,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8959,7 +9931,9 @@
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -8975,7 +9949,9 @@
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -8995,7 +9971,9 @@
       "width": 960,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -9011,7 +9989,9 @@
         "width": 960,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -9031,7 +10011,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -9047,7 +10029,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -9067,7 +10051,9 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -9083,7 +10069,9 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -9101,9 +10089,11 @@
       "status": "ok",
       "height": 1080,
       "width": 1920,
-      "fps": 30.0,
+      "fps": 25.0,
       "codec": "h264",
-      "bitrate": 0
+      "bitrate": 0,
+      "country": "GR",
+      "languages": []
     },
     "variants": [
       {
@@ -9117,9 +10107,11 @@
         "status": "ok",
         "height": 1080,
         "width": 1920,
-        "fps": 30.0,
+        "fps": 25.0,
         "codec": "h264",
-        "bitrate": 0
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   }
