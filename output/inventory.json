@@ -1,6 +1,6 @@
 [
   {
-    "id": "00sreplay.us@sd",
+    "id": "00sreplay.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "id": "100news.ua@sd",
+    "id": "100news.ua",
     "greek": false,
     "primary": null,
     "variants": [
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "id": "101tvmalaga.es@sd",
+    "id": "101tvmalaga.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -64,7 +64,7 @@
     ]
   },
   {
-    "id": "10tv.in@sd",
+    "id": "10tv.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -86,7 +86,7 @@
     ]
   },
   {
-    "id": "123tv.ve@sd",
+    "id": "123tv.ve",
     "greek": false,
     "primary": null,
     "variants": [
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "id": "13e.cl@sd",
+    "id": "13e.cl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -128,7 +128,7 @@
     ]
   },
   {
-    "id": "13emerue.fr@sd",
+    "id": "13emerue.fr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "id": "13festival.cl@sd",
+    "id": "13festival.cl",
     "greek": false,
     "primary": {
       "name": "13 Festival (1080p)",
@@ -186,9 +186,23 @@
     ]
   },
   {
-    "id": "13kids.cl@sd",
+    "id": "13kids.cl",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "13 Kids (1080p)",
+      "id": "13Kids.cl@SD",
+      "logo": "https://i.imgur.com/8WJUbSD.png",
+      "greek": false,
+      "category": "Children",
+      "source": "IPTV-org kids",
+      "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 30.0,
+      "codec": "h264",
+      "bitrate": 0
+    },
     "variants": [
       {
         "name": "13 Kids (1080p)",
@@ -198,17 +212,33 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 30.0,
+        "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "13realities.cl@sd",
+    "id": "13realities.cl",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "13 Realities (1080p)",
+      "id": "13Realities.cl@SD",
+      "logo": "https://i.imgur.com/m0SuwMU.png",
+      "greek": false,
+      "category": "Entertainment",
+      "source": "IPTV-org entertainment",
+      "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 30.0,
+      "codec": "h264",
+      "bitrate": 0
+    },
     "variants": [
       {
         "name": "13 Realities (1080p)",
@@ -218,15 +248,17 @@
         "category": "Entertainment",
         "source": "IPTV-org entertainment",
         "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 30.0,
+        "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "13siamthai.th@sd",
+    "id": "13siamthai.th",
     "greek": false,
     "primary": null,
     "variants": [
@@ -248,7 +280,7 @@
     ]
   },
   {
-    "id": "15plusmusic.ru@hd",
+    "id": "15plusmusic.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -268,7 +300,7 @@
     ]
   },
   {
-    "id": "16annieincinta.de@it",
+    "id": "16annieincinta.de",
     "greek": false,
     "primary": null,
     "variants": [
@@ -290,7 +322,7 @@
     ]
   },
   {
-    "id": "1hdmusictelevision.ru@hd",
+    "id": "1hdmusictelevision.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -310,7 +342,7 @@
     ]
   },
   {
-    "id": "1kzntv.za@sd",
+    "id": "1kzntv.za",
     "greek": false,
     "primary": null,
     "variants": [
@@ -330,7 +362,7 @@
     ]
   },
   {
-    "id": "20.it@sd",
+    "id": "20.it",
     "greek": false,
     "primary": null,
     "variants": [
@@ -350,7 +382,7 @@
     ]
   },
   {
-    "id": "24.sk@sd",
+    "id": "24.sk",
     "greek": false,
     "primary": {
       "name": ":24 (1080p)",
@@ -386,7 +418,7 @@
     ]
   },
   {
-    "id": "247boxtv.ir@sd",
+    "id": "247boxtv.ir",
     "greek": false,
     "primary": null,
     "variants": [
@@ -408,7 +440,7 @@
     ]
   },
   {
-    "id": "247canaldenoticias.ar@sd",
+    "id": "247canaldenoticias.ar",
     "greek": false,
     "primary": null,
     "variants": [
@@ -430,7 +462,7 @@
     ]
   },
   {
-    "id": "24horas.cl@sd",
+    "id": "24horas.cl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -452,7 +484,7 @@
     ]
   },
   {
-    "id": "24horas.es@sd",
+    "id": "24horas.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -474,7 +506,7 @@
     ]
   },
   {
-    "id": "24horascanarias.es@sd",
+    "id": "24horascanarias.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -494,7 +526,7 @@
     ]
   },
   {
-    "id": "24horascatalunya.es@sd",
+    "id": "24horascatalunya.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -516,7 +548,7 @@
     ]
   },
   {
-    "id": "24hourfreemovies.us@sd",
+    "id": "24hourfreemovies.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -538,7 +570,7 @@
     ]
   },
   {
-    "id": "24kanal.ua@sd",
+    "id": "24kanal.ua",
     "greek": false,
     "primary": null,
     "variants": [
@@ -560,7 +592,7 @@
     ]
   },
   {
-    "id": "24kz.kz@sd",
+    "id": "24kz.kz",
     "greek": false,
     "primary": null,
     "variants": [
@@ -580,7 +612,7 @@
     ]
   },
   {
-    "id": "24news.in@sd",
+    "id": "24news.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -602,7 +634,7 @@
     ]
   },
   {
-    "id": "24newshd.pk@sd",
+    "id": "24newshd.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -624,7 +656,7 @@
     ]
   },
   {
-    "id": "24tv.tr@sd",
+    "id": "24tv.tr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -644,7 +676,7 @@
     ]
   },
   {
-    "id": "2gb.au@sd",
+    "id": "2gb.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -664,7 +696,7 @@
     ]
   },
   {
-    "id": "2tv.lt@sd",
+    "id": "2tv.lt",
     "greek": false,
     "primary": {
       "name": "2TV (1080p)",
@@ -679,7 +711,7 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 2598962
+      "bitrate": 2926792
     },
     "variants": [
       {
@@ -695,12 +727,12 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 2598962
+        "bitrate": 2926792
       }
     ]
   },
   {
-    "id": "2x2.ru@sd",
+    "id": "2x2.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -720,7 +752,7 @@
     ]
   },
   {
-    "id": "30ageorgiahollywoodreview.us@sd",
+    "id": "30ageorgiahollywoodreview.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -742,7 +774,7 @@
     ]
   },
   {
-    "id": "30agolfkingdom.us@sd",
+    "id": "30agolfkingdom.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -764,7 +796,7 @@
     ]
   },
   {
-    "id": "30alionelnation.us@sd",
+    "id": "30alionelnation.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -784,7 +816,7 @@
     ]
   },
   {
-    "id": "30aloomeredtv.us@sd",
+    "id": "30aloomeredtv.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -804,7 +836,7 @@
     ]
   },
   {
-    "id": "30amusic.us@sd",
+    "id": "30amusic.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -826,7 +858,7 @@
     ]
   },
   {
-    "id": "30asidewalks.us@sd",
+    "id": "30asidewalks.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -848,7 +880,7 @@
     ]
   },
   {
-    "id": "30atelevisionchannel.us@sd",
+    "id": "30atelevisionchannel.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -870,7 +902,7 @@
     ]
   },
   {
-    "id": "30atvclassicmovies.us@sd",
+    "id": "30atvclassicmovies.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -892,7 +924,7 @@
     ]
   },
   {
-    "id": "312kino.kg@sd",
+    "id": "312kino.kg",
     "greek": false,
     "primary": null,
     "variants": [
@@ -912,7 +944,7 @@
     ]
   },
   {
-    "id": "312tv.kg@sd",
+    "id": "312tv.kg",
     "greek": false,
     "primary": null,
     "variants": [
@@ -932,7 +964,7 @@
     ]
   },
   {
-    "id": "360.tr@sd",
+    "id": "360.tr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -952,7 +984,7 @@
     ]
   },
   {
-    "id": "360news.ru@sd",
+    "id": "360news.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -964,17 +996,15 @@
         "category": "News",
         "source": "IPTV-org news",
         "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
-        "status": "ok",
-        "height": 360,
-        "width": 640,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "360tunebox.nl@sd",
+    "id": "360tunebox.nl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -996,7 +1026,7 @@
     ]
   },
   {
-    "id": "365daystv.ru@sd",
+    "id": "365daystv.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1016,7 +1046,7 @@
     ]
   },
   {
-    "id": "365news.pk@sd",
+    "id": "365news.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1038,7 +1068,7 @@
     ]
   },
   {
-    "id": "3abnkids.us@sd",
+    "id": "3abnkids.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1060,7 +1090,7 @@
     ]
   },
   {
-    "id": "3abnpraisehimmusicnetwork.us@sd",
+    "id": "3abnpraisehimmusicnetwork.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1082,7 +1112,7 @@
     ]
   },
   {
-    "id": "3aw.au@sd",
+    "id": "3aw.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1102,7 +1132,7 @@
     ]
   },
   {
-    "id": "3catexclusiu1.es@sd",
+    "id": "3catexclusiu1.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1122,7 +1152,7 @@
     ]
   },
   {
-    "id": "3catexclusiu2.es@sd",
+    "id": "3catexclusiu2.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1142,7 +1172,7 @@
     ]
   },
   {
-    "id": "3catexclusiu3.es@sd",
+    "id": "3catexclusiu3.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1162,23 +1192,9 @@
     ]
   },
   {
-    "id": "3catinfo.es@sd",
+    "id": "3catinfo.es",
     "greek": false,
-    "primary": {
-      "name": "3CatInfo (1080p)",
-      "id": "3CatInfo.es@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png",
-      "greek": false,
-      "category": "News",
-      "source": "IPTV-org news",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
         "name": "3CatInfo (1080p)",
@@ -1188,17 +1204,15 @@
         "category": "News",
         "source": "IPTV-org news",
         "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "4dmasnoticiastv.py@sd",
+    "id": "4dmasnoticiastv.py",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1218,7 +1232,7 @@
     ]
   },
   {
-    "id": "4e.gr@sd",
+    "id": "4e.gr",
     "greek": true,
     "primary": {
       "name": "4E (1080p)",
@@ -1254,7 +1268,7 @@
     ]
   },
   {
-    "id": "4fundance.pl@sd",
+    "id": "4fundance.pl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1276,7 +1290,7 @@
     ]
   },
   {
-    "id": "4funkids.pl@sd",
+    "id": "4funkids.pl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1296,7 +1310,7 @@
     ]
   },
   {
-    "id": "4funtv.pl@sd",
+    "id": "4funtv.pl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1316,10 +1330,10 @@
     ]
   },
   {
-    "id": "4kurd.fr@sd",
+    "id": "4kurd.fr",
     "greek": false,
     "primary": {
-      "name": "4Kurd",
+      "name": "4Kurd (1080p)",
       "id": "4Kurd.fr@SD",
       "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
       "greek": false,
@@ -1335,7 +1349,7 @@
     },
     "variants": [
       {
-        "name": "4Kurd",
+        "name": "4Kurd (1080p)",
         "id": "4Kurd.fr@SD",
         "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
         "greek": false,
@@ -1352,7 +1366,7 @@
     ]
   },
   {
-    "id": "4music.fr@sd",
+    "id": "4music.fr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1374,7 +1388,7 @@
     ]
   },
   {
-    "id": "4tvnews.in@sd",
+    "id": "4tvnews.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1387,16 +1401,16 @@
         "source": "IPTV-org news",
         "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
         "status": "ok",
-        "height": 576,
-        "width": 1024,
-        "fps": 25.0,
+        "height": 0,
+        "width": 0,
+        "fps": 0,
         "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "4utv.tr@sd",
+    "id": "4utv.tr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1418,7 +1432,7 @@
     ]
   },
   {
-    "id": "50centaction.us@sd",
+    "id": "50centaction.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1440,7 +1454,7 @@
     ]
   },
   {
-    "id": "51radiotv.it@sd",
+    "id": "51radiotv.it",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1462,7 +1476,7 @@
     ]
   },
   {
-    "id": "5aabtv.ca@sd",
+    "id": "5aabtv.ca",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1484,7 +1498,7 @@
     ]
   },
   {
-    "id": "5gold.il@sd",
+    "id": "5gold.il",
     "greek": false,
     "primary": {
       "name": "5Gold (1080p)",
@@ -1520,7 +1534,7 @@
     ]
   },
   {
-    "id": "5live.il@sd",
+    "id": "5live.il",
     "greek": false,
     "primary": {
       "name": "5Live (1080p)",
@@ -1556,7 +1570,7 @@
     ]
   },
   {
-    "id": "5max.il@sd",
+    "id": "5max.il",
     "greek": false,
     "primary": {
       "name": "5Max (1080p)",
@@ -1592,7 +1606,7 @@
     ]
   },
   {
-    "id": "5plus.il@sd",
+    "id": "5plus.il",
     "greek": false,
     "primary": {
       "name": "5Plus (1080p)",
@@ -1628,7 +1642,7 @@
     ]
   },
   {
-    "id": "5plus.mm@sd",
+    "id": "5plus.mm",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1648,10 +1662,10 @@
     ]
   },
   {
-    "id": "5sport.il@sd",
+    "id": "5sport.il",
     "greek": false,
     "primary": {
-      "name": "5Sport",
+      "name": "5Sport (1080p)",
       "id": "5Sport.il@SD",
       "logo": "https://i.imgur.com/dRVsB89.png",
       "greek": false,
@@ -1667,7 +1681,7 @@
     },
     "variants": [
       {
-        "name": "5Sport",
+        "name": "5Sport (1080p)",
         "id": "5Sport.il@SD",
         "logo": "https://i.imgur.com/dRVsB89.png",
         "greek": false,
@@ -1684,7 +1698,7 @@
     ]
   },
   {
-    "id": "5sport4k.il@sd",
+    "id": "5sport4k.il",
     "greek": false,
     "primary": {
       "name": "5Sport 4K (1080p)",
@@ -1720,7 +1734,7 @@
     ]
   },
   {
-    "id": "5stars.il@sd",
+    "id": "5stars.il",
     "greek": false,
     "primary": {
       "name": "5Stars (1080p)",
@@ -1756,7 +1770,7 @@
     ]
   },
   {
-    "id": "6eren.dk@sd",
+    "id": "6eren.dk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1776,7 +1790,7 @@
     ]
   },
   {
-    "id": "6pr.au@sd",
+    "id": "6pr.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1796,7 +1810,7 @@
     ]
   },
   {
-    "id": "6ter.fr@sd",
+    "id": "6ter.fr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1818,10 +1832,10 @@
     ]
   },
   {
-    "id": "6tvtelugu.in@sd",
+    "id": "6tvtelugu.in",
     "greek": false,
     "primary": {
-      "name": "6 TV Telugu (576p)",
+      "name": "6 TV Telugu (1080p)",
       "id": "6TVTelugu.in@SD",
       "logo": "https://i.imgur.com/l3EcRnZ.png",
       "greek": false,
@@ -1837,7 +1851,7 @@
     },
     "variants": [
       {
-        "name": "6 TV Telugu (576p)",
+        "name": "6 TV Telugu (1080p)",
         "id": "6TVTelugu.in@SD",
         "logo": "https://i.imgur.com/l3EcRnZ.png",
         "greek": false,
@@ -1854,7 +1868,7 @@
     ]
   },
   {
-    "id": "7080tv.it@sd",
+    "id": "7080tv.it",
     "greek": false,
     "primary": {
       "name": "70-80 TV (1080p)",
@@ -1890,7 +1904,7 @@
     ]
   },
   {
-    "id": "70scinema.us@sd",
+    "id": "70scinema.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1912,7 +1926,7 @@
     ]
   },
   {
-    "id": "78tv.bg@sd",
+    "id": "78tv.bg",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1932,7 +1946,7 @@
     ]
   },
   {
-    "id": "7gold.it@sd",
+    "id": "7gold.it",
     "greek": false,
     "primary": {
       "name": "7 Gold (1080p)",
@@ -1968,7 +1982,7 @@
     ]
   },
   {
-    "id": "7info.ci@sd",
+    "id": "7info.ci",
     "greek": false,
     "primary": null,
     "variants": [
@@ -1990,7 +2004,7 @@
     ]
   },
   {
-    "id": "7news.pk@sd",
+    "id": "7news.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2010,7 +2024,7 @@
     ]
   },
   {
-    "id": "7radiovisione.it@hd",
+    "id": "7radiovisione.it",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2032,7 +2046,7 @@
     ]
   },
   {
-    "id": "7smusic.in@sd",
+    "id": "7smusic.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2045,8 +2059,8 @@
         "source": "IPTV-org music",
         "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8",
         "status": "ok",
-        "height": 576,
-        "width": 1024,
+        "height": 240,
+        "width": 424,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0
@@ -2054,7 +2068,7 @@
     ]
   },
   {
-    "id": "7xmusic.in@sd",
+    "id": "7xmusic.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2074,7 +2088,7 @@
     ]
   },
   {
-    "id": "80srewind.us@sd",
+    "id": "80srewind.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2096,7 +2110,7 @@
     ]
   },
   {
-    "id": "88stereo.cr@sd",
+    "id": "88stereo.cr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2118,7 +2132,7 @@
     ]
   },
   {
-    "id": "8xm.pk@hd",
+    "id": "8xm.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2138,7 +2152,7 @@
     ]
   },
   {
-    "id": "90skids.us@sd",
+    "id": "90skids.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2160,7 +2174,7 @@
     ]
   },
   {
-    "id": "90skidstv2.us@sd",
+    "id": "90skidstv2.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2182,7 +2196,7 @@
     ]
   },
   {
-    "id": "90sthrowback.us@sd",
+    "id": "90sthrowback.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2204,7 +2218,7 @@
     ]
   },
   {
-    "id": "92newshd.pk@sd",
+    "id": "92newshd.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2224,7 +2238,7 @@
     ]
   },
   {
-    "id": "981pearlfm.sx@sd",
+    "id": "981pearlfm.sx",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2246,7 +2260,7 @@
     ]
   },
   {
-    "id": "99tv.in@sd",
+    "id": "99tv.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2268,7 +2282,7 @@
     ]
   },
   {
-    "id": "9gem.au@sydney",
+    "id": "9gem.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2288,7 +2302,7 @@
     ]
   },
   {
-    "id": "9go.au@sydney",
+    "id": "9go.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2308,7 +2322,7 @@
     ]
   },
   {
-    "id": "9plusnews.in@sd",
+    "id": "9plusnews.in",
     "greek": false,
     "primary": {
       "name": "9 Plus News (1080p)",
@@ -2344,7 +2358,7 @@
     ]
   },
   {
-    "id": "9xjalwa.in@sd",
+    "id": "9xjalwa.in",
     "greek": false,
     "primary": {
       "name": "9X Jalwa (1080p)",
@@ -2380,7 +2394,7 @@
     ]
   },
   {
-    "id": "9xjhakaas.in@sd",
+    "id": "9xjhakaas.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2400,7 +2414,7 @@
     ]
   },
   {
-    "id": "9xm.in@sd",
+    "id": "9xm.in",
     "greek": false,
     "primary": {
       "name": "9XM (1080p)",
@@ -2436,7 +2450,7 @@
     ]
   },
   {
-    "id": "9xtashan.in@sd",
+    "id": "9xtashan.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2456,7 +2470,7 @@
     ]
   },
   {
-    "id": "a1.ru@sd",
+    "id": "a1.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2478,7 +2492,7 @@
     ]
   },
   {
-    "id": "a24.ar@sd",
+    "id": "a24.ar",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2498,7 +2512,7 @@
     ]
   },
   {
-    "id": "a24paraguay.py@sd",
+    "id": "a24paraguay.py",
     "greek": false,
     "primary": {
       "name": "A24 Paraguay (1080p)",
@@ -2534,7 +2548,7 @@
     ]
   },
   {
-    "id": "a2cnn.al@sd",
+    "id": "a2cnn.al",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2556,7 +2570,7 @@
     ]
   },
   {
-    "id": "a2imusic.sn@sd",
+    "id": "a2imusic.sn",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2578,7 +2592,7 @@
     ]
   },
   {
-    "id": "aajentertainment.pk@sd",
+    "id": "aajentertainment.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2598,7 +2612,7 @@
     ]
   },
   {
-    "id": "aakaashaath.in@sd",
+    "id": "aakaashaath.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2620,23 +2634,9 @@
     ]
   },
   {
-    "id": "aaryaatv.in@sd",
+    "id": "aaryaatv.in",
     "greek": false,
-    "primary": {
-      "name": "Aaryaa TV (1080p)",
-      "id": "AaryaaTV.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png",
-      "greek": false,
-      "category": "Music",
-      "source": "IPTV-org music",
-      "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Aaryaa TV (1080p)",
@@ -2646,17 +2646,15 @@
         "category": "Music",
         "source": "IPTV-org music",
         "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "aathavantv.uk@sd",
+    "id": "aathavantv.uk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2676,7 +2674,7 @@
     ]
   },
   {
-    "id": "ab1.fr@sd",
+    "id": "ab1.fr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2698,7 +2696,7 @@
     ]
   },
   {
-    "id": "abcentertains.au@sydney",
+    "id": "abcentertains.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2720,7 +2718,7 @@
     ]
   },
   {
-    "id": "abckids.au@sydney",
+    "id": "abckids.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2732,17 +2730,15 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://c.mjh.nz/abc-kids.m3u8",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "abctvplus.au@sydney",
+    "id": "abctvplus.au",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2754,17 +2750,15 @@
         "category": "Entertainment",
         "source": "IPTV-org entertainment",
         "url": "https://c.mjh.nz/abc-tv-plus.m3u8",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "abdulmajeedabdullah.sa@sd",
+    "id": "abdulmajeedabdullah.sa",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2784,7 +2778,7 @@
     ]
   },
   {
-    "id": "abejalestv.ve@hd",
+    "id": "abejalestv.ve",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2804,7 +2798,7 @@
     ]
   },
   {
-    "id": "abnbiblemovieschannel.us@sd",
+    "id": "abnbiblemovieschannel.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2826,7 +2820,7 @@
     ]
   },
   {
-    "id": "absoluterealitybywetv.us@sd",
+    "id": "absoluterealitybywetv.us",
     "greek": false,
     "primary": {
       "name": "Absolute Reality by WE TV (1080p)",
@@ -2862,7 +2856,7 @@
     ]
   },
   {
-    "id": "acasa.ro@sd",
+    "id": "acasa.ro",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2884,7 +2878,7 @@
     ]
   },
   {
-    "id": "acasagold.ro@sd",
+    "id": "acasagold.ro",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2906,7 +2900,7 @@
     ]
   },
   {
-    "id": "accdigitalnetwork.us@sd",
+    "id": "accdigitalnetwork.us",
     "greek": false,
     "primary": {
       "name": "ACC Digital Network (1080p)",
@@ -2942,7 +2936,7 @@
     ]
   },
   {
-    "id": "accesdirect.ro@sd",
+    "id": "accesdirect.ro",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2964,7 +2958,7 @@
     ]
   },
   {
-    "id": "acecountryradio.us@kpvmld",
+    "id": "acecountryradio.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -2986,10 +2980,25 @@
     ]
   },
   {
-    "id": "acetv.us@kcksld",
+    "id": "acetv.us",
     "greek": false,
     "primary": null,
     "variants": [
+      {
+        "name": "Ace TV (480p)",
+        "id": "AceTV.us@SD",
+        "logo": "https://i.imgur.com/KtXQeeZ.png",
+        "greek": false,
+        "category": "Entertainment",
+        "source": "IPTV-org entertainment",
+        "url": "https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8",
+        "status": "ok",
+        "height": 480,
+        "width": 720,
+        "fps": 30.0,
+        "codec": "h264",
+        "bitrate": 0
+      },
       {
         "name": "Ace TV KCKS-LD (720p)",
         "id": "AceTV.us@KCKSLD",
@@ -3008,29 +3017,7 @@
     ]
   },
   {
-    "id": "acetv.us@sd",
-    "greek": false,
-    "primary": null,
-    "variants": [
-      {
-        "name": "Ace TV (480p)",
-        "id": "AceTV.us@SD",
-        "logo": "https://i.imgur.com/KtXQeeZ.png",
-        "greek": false,
-        "category": "Entertainment",
-        "source": "IPTV-org entertainment",
-        "url": "https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8",
-        "status": "ok",
-        "height": 480,
-        "width": 720,
-        "fps": 30.0,
-        "codec": "h264",
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "acheloostv.gr@sd",
+    "id": "acheloostv.gr",
     "greek": true,
     "primary": {
       "name": "Acheloos TV (576p)",
@@ -3066,7 +3053,7 @@
     ]
   },
   {
-    "id": "acisporttv.it@sd",
+    "id": "acisporttv.it",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3088,7 +3075,7 @@
     ]
   },
   {
-    "id": "aclcornholetv.us@sd",
+    "id": "aclcornholetv.us",
     "greek": false,
     "primary": {
       "name": "ACL Cornhole TV (1080p)",
@@ -3124,7 +3111,7 @@
     ]
   },
   {
-    "id": "action.fr@sd",
+    "id": "action.fr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3146,10 +3133,10 @@
     ]
   },
   {
-    "id": "action24.gr@sd",
+    "id": "action24.gr",
     "greek": true,
     "primary": {
-      "name": "Action 24 (1080p) [Not 24/7]",
+      "name": "Action 24 [Not 24/7] (1080p)",
       "id": "Action24.gr@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
       "greek": true,
@@ -3165,7 +3152,7 @@
     },
     "variants": [
       {
-        "name": "Action 24 (1080p) [Not 24/7]",
+        "name": "Action 24 [Not 24/7] (1080p)",
         "id": "Action24.gr@SD",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
         "greek": true,
@@ -3182,7 +3169,7 @@
     ]
   },
   {
-    "id": "activatv.es@sd",
+    "id": "activatv.es",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3204,7 +3191,7 @@
     ]
   },
   {
-    "id": "acwugtv.ug@sd",
+    "id": "acwugtv.ug",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3224,7 +3211,7 @@
     ]
   },
   {
-    "id": "adotv.bj@sd",
+    "id": "adotv.bj",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3244,10 +3231,25 @@
     ]
   },
   {
-    "id": "adrenalinapuratv.us@brazil",
+    "id": "adrenalinapuratv.us",
     "greek": false,
     "primary": null,
     "variants": [
+      {
+        "name": "Adrenalina Pura TV (720p)",
+        "id": "AdrenalinaPuraTV.us@SD",
+        "logo": "https://i.imgur.com/Pvid2iH.png",
+        "greek": false,
+        "category": "Movies & series",
+        "source": "IPTV-org movies",
+        "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
+        "status": "ok",
+        "height": 720,
+        "width": 1280,
+        "fps": 30.0,
+        "codec": "h264",
+        "bitrate": 0
+      },
       {
         "name": "Adrenalina Pura TV Brazil",
         "id": "AdrenalinaPuraTV.us@Brazil",
@@ -3266,29 +3268,7 @@
     ]
   },
   {
-    "id": "adrenalinapuratv.us@sd",
-    "greek": false,
-    "primary": null,
-    "variants": [
-      {
-        "name": "Adrenalina Pura TV (720p)",
-        "id": "AdrenalinaPuraTV.us@SD",
-        "logo": "https://i.imgur.com/Pvid2iH.png",
-        "greek": false,
-        "category": "Movies & series",
-        "source": "IPTV-org movies",
-        "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 30.0,
-        "codec": "h264",
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "adriamusictelevision.de@sd",
+    "id": "adriamusictelevision.de",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3308,7 +3288,7 @@
     ]
   },
   {
-    "id": "adultswim.us@east",
+    "id": "adultswim.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3330,7 +3310,7 @@
     ]
   },
   {
-    "id": "adventureearth.de@sd",
+    "id": "adventureearth.de",
     "greek": false,
     "primary": {
       "name": "Adventure Earth (1080p)",
@@ -3366,7 +3346,7 @@
     ]
   },
   {
-    "id": "ae.us@east",
+    "id": "ae.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3386,29 +3366,7 @@
     ]
   },
   {
-    "id": "aelatinamerica.us@brazil",
-    "greek": false,
-    "primary": null,
-    "variants": [
-      {
-        "name": "A&E Latin America Brazil (720p)",
-        "id": "AELatinAmerica.us@Brazil",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
-        "greek": false,
-        "category": "Entertainment",
-        "source": "IPTV-org entertainment",
-        "url": "http://79.127.238.228:14551",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 29.97002997002997,
-        "codec": "h264",
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "aelatinamerica.us@panregional",
+    "id": "aelatinamerica.us",
     "greek": false,
     "primary": {
       "name": "A&E Latin America (1080p)",
@@ -3440,11 +3398,26 @@
         "fps": 59.94005994005994,
         "codec": "h264",
         "bitrate": 0
+      },
+      {
+        "name": "A&E Latin America Brazil (720p)",
+        "id": "AELatinAmerica.us@Brazil",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+        "greek": false,
+        "category": "Entertainment",
+        "source": "IPTV-org entertainment",
+        "url": "http://79.127.238.228:14551",
+        "status": "ok",
+        "height": 720,
+        "width": 1280,
+        "fps": 29.97002997002997,
+        "codec": "h264",
+        "bitrate": 0
       }
     ]
   },
   {
-    "id": "aeolostv.gr@sd",
+    "id": "aeolostv.gr",
     "greek": true,
     "primary": {
       "name": "Aeolos TV (1080p)",
@@ -3480,7 +3453,7 @@
     ]
   },
   {
-    "id": "aeradiotv.cl@sd",
+    "id": "aeradiotv.cl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3500,7 +3473,7 @@
     ]
   },
   {
-    "id": "afarinbaxcha.iq@sd",
+    "id": "afarinbaxcha.iq",
     "greek": false,
     "primary": {
       "name": "Afarin Baxcha (1080p)",
@@ -3536,10 +3509,10 @@
     ]
   },
   {
-    "id": "afarintv.iq@sd",
+    "id": "afarintv.iq",
     "greek": false,
     "primary": {
-      "name": "Afarin TV (720p) [Not 24/7]",
+      "name": "Afarin TV [Not 24/7] (1080p)",
       "id": "AfarinTV.iq@SD",
       "logo": "https://i.imgur.com/6MnXD7g.png",
       "greek": false,
@@ -3555,7 +3528,7 @@
     },
     "variants": [
       {
-        "name": "Afarin TV (720p) [Not 24/7]",
+        "name": "Afarin TV [Not 24/7] (1080p)",
         "id": "AfarinTV.iq@SD",
         "logo": "https://i.imgur.com/6MnXD7g.png",
         "greek": false,
@@ -3572,7 +3545,7 @@
     ]
   },
   {
-    "id": "afghannobelmovies.ca@sd",
+    "id": "afghannobelmovies.ca",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3592,7 +3565,7 @@
     ]
   },
   {
-    "id": "aflam.sa@sd",
+    "id": "aflam.sa",
     "greek": false,
     "primary": {
       "name": "Aflam (1080p)",
@@ -3628,7 +3601,7 @@
     ]
   },
   {
-    "id": "afntv.ir@sd",
+    "id": "afntv.ir",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3650,7 +3623,7 @@
     ]
   },
   {
-    "id": "afrafilm.ir@sd",
+    "id": "afrafilm.ir",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3672,7 +3645,7 @@
     ]
   },
   {
-    "id": "africa24sport.fr@sd",
+    "id": "africa24sport.fr",
     "greek": false,
     "primary": {
       "name": "Africa 24 Sport (1080p)",
@@ -3708,7 +3681,7 @@
     ]
   },
   {
-    "id": "afrobeattventertainment.uk@sd",
+    "id": "afrobeattventertainment.uk",
     "greek": false,
     "primary": {
       "name": "Afrobeat TV Entertainment (1080p)",
@@ -3744,7 +3717,7 @@
     ]
   },
   {
-    "id": "aghaniaghanitv.lb@sd",
+    "id": "aghaniaghanitv.lb",
     "greek": false,
     "primary": {
       "name": "Aghani Aghani TV (1080p)",
@@ -3780,9 +3753,23 @@
     ]
   },
   {
-    "id": "ahaber.tr@sd",
+    "id": "ahaber.tr",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "A Haber (1080p)",
+      "id": "AHaber.tr@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+      "greek": false,
+      "category": "News",
+      "source": "IPTV-org news",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0
+    },
     "variants": [
       {
         "name": "A Haber (1080p)",
@@ -3792,15 +3779,17 @@
         "category": "News",
         "source": "IPTV-org news",
         "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "aigaiotv.gr@sd",
+    "id": "aigaiotv.gr",
     "greek": true,
     "primary": {
       "name": "Aigaio TV (720p)",
@@ -3836,7 +3825,7 @@
     ]
   },
   {
-    "id": "airconnecttv.fr@sd",
+    "id": "airconnecttv.fr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3858,7 +3847,7 @@
     ]
   },
   {
-    "id": "akilikids.ke@sd",
+    "id": "akilikids.ke",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3880,7 +3869,7 @@
     ]
   },
   {
-    "id": "alankartv.in@sd",
+    "id": "alankartv.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3902,10 +3891,10 @@
     ]
   },
   {
-    "id": "alarabiyaprograms.ae@sd",
+    "id": "alarabiyaprograms.ae",
     "greek": false,
     "primary": {
-      "name": "Al Arabiya Programs (1280p)",
+      "name": "Al Arabiya Programs (1080p)",
       "id": "AlArabiyaPrograms.ae@SD",
       "logo": "https://i.imgur.com/Hoc3cfO.png",
       "greek": false,
@@ -3921,7 +3910,7 @@
     },
     "variants": [
       {
-        "name": "Al Arabiya Programs (1280p)",
+        "name": "Al Arabiya Programs (1080p)",
         "id": "AlArabiyaPrograms.ae@SD",
         "logo": "https://i.imgur.com/Hoc3cfO.png",
         "greek": false,
@@ -3938,7 +3927,7 @@
     ]
   },
   {
-    "id": "albkanalemusictv.al@hd",
+    "id": "albkanalemusictv.al",
     "greek": false,
     "primary": {
       "name": "AlbKanale Music TV HD (1080p)",
@@ -3974,7 +3963,7 @@
     ]
   },
   {
-    "id": "alcancefmplaytv.py@sd",
+    "id": "alcancefmplaytv.py",
     "greek": false,
     "primary": null,
     "variants": [
@@ -3994,7 +3983,7 @@
     ]
   },
   {
-    "id": "alegriatv.bo@sd",
+    "id": "alegriatv.bo",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4014,10 +4003,10 @@
     ]
   },
   {
-    "id": "alerttv.gr@sd",
+    "id": "alerttv.gr",
     "greek": true,
     "primary": {
-      "name": "Alert TV (576p) [Not 24/7]",
+      "name": "Alert TV [Not 24/7] (576p)",
       "id": "AlertTV.gr@SD",
       "logo": "https://i.imgur.com/xqa87lG.png",
       "greek": true,
@@ -4033,7 +4022,7 @@
     },
     "variants": [
       {
-        "name": "Alert TV (576p) [Not 24/7]",
+        "name": "Alert TV [Not 24/7] (576p)",
         "id": "AlertTV.gr@SD",
         "logo": "https://i.imgur.com/xqa87lG.png",
         "greek": true,
@@ -4050,7 +4039,7 @@
     ]
   },
   {
-    "id": "alfadramas.gr@sd",
+    "id": "alfadramas.gr",
     "greek": true,
     "primary": {
       "name": "Alfa Dramas (720p)",
@@ -4086,7 +4075,7 @@
     ]
   },
   {
-    "id": "alfasport.cy@sd",
+    "id": "alfasport.cy",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4106,7 +4095,7 @@
     ]
   },
   {
-    "id": "aliraqiasport.iq@sd",
+    "id": "aliraqiasport.iq",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4128,7 +4117,7 @@
     ]
   },
   {
-    "id": "aljazeeradocumentary.qa@sd",
+    "id": "aljazeeradocumentary.qa",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4148,7 +4137,7 @@
     ]
   },
   {
-    "id": "allocine.cm@sd",
+    "id": "allocine.cm",
     "greek": false,
     "primary": {
       "name": "Allo Cine (1080p)",
@@ -4184,7 +4173,7 @@
     ]
   },
   {
-    "id": "alltimemovies.in@sd",
+    "id": "alltimemovies.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4206,7 +4195,7 @@
     ]
   },
   {
-    "id": "alphacinema.ru@hd",
+    "id": "alphacinema.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4226,7 +4215,7 @@
     ]
   },
   {
-    "id": "alphatv.gr@sd",
+    "id": "alphatv.gr",
     "greek": true,
     "primary": {
       "name": "Alpha TV (1080p)",
@@ -4262,7 +4251,7 @@
     ]
   },
   {
-    "id": "alternatv.ar@sd",
+    "id": "alternatv.ar",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4284,7 +4273,7 @@
     ]
   },
   {
-    "id": "amceurope.uk@bulgary",
+    "id": "amceurope.uk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4300,14 +4289,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "amceurope.uk@czechrepublic",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "AMC Europe Czech Republic",
         "id": "AMCEurope.uk@CzechRepublic",
@@ -4320,14 +4302,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "amceurope.uk@hungary",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "AMC Europe Hungary",
         "id": "AMCEurope.uk@Hungary",
@@ -4340,14 +4315,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "amceurope.uk@romania",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "AMC Europe Romania (576i)",
         "id": "AMCEurope.uk@Romania",
@@ -4364,10 +4332,23 @@
     ]
   },
   {
-    "id": "amclatinamerica.us@brazil",
+    "id": "amclatinamerica.us",
     "greek": false,
     "primary": null,
     "variants": [
+      {
+        "name": "AMC Latin America (1080p)",
+        "id": "AMCLatinAmerica.us@Panregional",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+        "greek": false,
+        "category": "Movies & series",
+        "source": "IPTV-org movies",
+        "url": "http://15.204.246.24:8080/AMCHD/index.m3u8",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0
+      },
       {
         "name": "AMC Latin America Brazil (720p)",
         "id": "AMCLatinAmerica.us@Brazil",
@@ -4384,27 +4365,7 @@
     ]
   },
   {
-    "id": "amclatinamerica.us@panregional",
-    "greek": false,
-    "primary": null,
-    "variants": [
-      {
-        "name": "AMC Latin America (1080p)",
-        "id": "AMCLatinAmerica.us@Panregional",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-        "greek": false,
-        "category": "Movies & series",
-        "source": "IPTV-org movies",
-        "url": "http://15.204.246.24:8080/AMCHD/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "amcthrillers.us@sd",
+    "id": "amcthrillers.us",
     "greek": false,
     "primary": {
       "name": "AMC Thrillers (1080p)",
@@ -4440,7 +4401,7 @@
     ]
   },
   {
-    "id": "amediahit.ru@sd",
+    "id": "amediahit.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4460,7 +4421,7 @@
     ]
   },
   {
-    "id": "amediapremium.ru@sd",
+    "id": "amediapremium.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4480,10 +4441,10 @@
     ]
   },
   {
-    "id": "americanheroeschannel.us@sd",
+    "id": "americanheroeschannel.us",
     "greek": false,
     "primary": {
-      "name": "American Heroes Channel (720p)",
+      "name": "American Heroes Channel (1080p)",
       "id": "AmericanHeroesChannel.us@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
       "greek": false,
@@ -4499,7 +4460,7 @@
     },
     "variants": [
       {
-        "name": "American Heroes Channel (720p)",
+        "name": "American Heroes Channel (1080p)",
         "id": "AmericanHeroesChannel.us@SD",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
         "greek": false,
@@ -4516,7 +4477,7 @@
     ]
   },
   {
-    "id": "americanhorrors.us@sd",
+    "id": "americanhorrors.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4536,7 +4497,7 @@
     ]
   },
   {
-    "id": "americanninjawarrior.us@sd",
+    "id": "americanninjawarrior.us",
     "greek": false,
     "primary": {
       "name": "American Ninja Warrior (1080p)",
@@ -4572,10 +4533,10 @@
     ]
   },
   {
-    "id": "amouyazidtv.dz@sd",
+    "id": "amouyazidtv.dz",
     "greek": false,
     "primary": {
-      "name": "Amou Yazid TV (576p)",
+      "name": "Amou Yazid TV (1080p)",
       "id": "AmouYazidTV.dz@SD",
       "logo": "https://i.imgur.com/L8UPGPC.png",
       "greek": false,
@@ -4591,7 +4552,7 @@
     },
     "variants": [
       {
-        "name": "Amou Yazid TV (576p)",
+        "name": "Amou Yazid TV (1080p)",
         "id": "AmouYazidTV.dz@SD",
         "logo": "https://i.imgur.com/L8UPGPC.png",
         "greek": false,
@@ -4608,7 +4569,7 @@
     ]
   },
   {
-    "id": "andtv.in@international",
+    "id": "andtv.in",
     "greek": false,
     "primary": {
       "name": "&TV International (1080p)",
@@ -4644,7 +4605,7 @@
     ]
   },
   {
-    "id": "aneflixlive.us@hd",
+    "id": "aneflixlive.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4664,7 +4625,7 @@
     ]
   },
   {
-    "id": "ani.ru@sd",
+    "id": "ani.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4684,10 +4645,10 @@
     ]
   },
   {
-    "id": "animalplanet.us@east",
+    "id": "animalplanet.us",
     "greek": false,
     "primary": {
-      "name": "Animal Planet (United States) (720p)",
+      "name": "Animal Planet (United States) (1080p)",
       "id": "AnimalPlanet.us@East",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
       "greek": false,
@@ -4703,7 +4664,7 @@
     },
     "variants": [
       {
-        "name": "Animal Planet (United States) (720p)",
+        "name": "Animal Planet (United States) (1080p)",
         "id": "AnimalPlanet.us@East",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
         "greek": false,
@@ -4720,7 +4681,7 @@
     ]
   },
   {
-    "id": "animalplanetlatinamerica.us@hd",
+    "id": "animalplanetlatinamerica.us",
     "greek": false,
     "primary": {
       "name": "Animal Planet Latin America HD (1080p)",
@@ -4752,14 +4713,7 @@
         "fps": 29.97002997002997,
         "codec": "h264",
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "animalplanetlatinamerica.us@sd",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "Animal Planet Latin America (1080p)",
         "id": "AnimalPlanetLatinAmerica.us@SD",
@@ -4776,7 +4730,7 @@
     ]
   },
   {
-    "id": "anmolcinema.in@sd",
+    "id": "anmolcinema.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4798,7 +4752,7 @@
     ]
   },
   {
-    "id": "anmolcinema2.in@sd",
+    "id": "anmolcinema2.in",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4820,7 +4774,7 @@
     ]
   },
   {
-    "id": "ant1.gr@sd",
+    "id": "ant1.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -4840,7 +4794,7 @@
     ]
   },
   {
-    "id": "antenaplayevents.ro@sd",
+    "id": "antenaplayevents.ro",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4862,7 +4816,7 @@
     ]
   },
   {
-    "id": "antenasport.ro@sd",
+    "id": "antenasport.ro",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4884,7 +4838,7 @@
     ]
   },
   {
-    "id": "antenna2000smovies.ru@hd",
+    "id": "antenna2000smovies.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4904,10 +4858,10 @@
     ]
   },
   {
-    "id": "antennaadventure.ru@hd",
+    "id": "antennaadventure.ru",
     "greek": false,
     "primary": {
-      "name": "ANTENNA Adventure",
+      "name": "ANTENNA Adventure (1080p)",
       "id": "ANTENNAAdventure.ru@HD",
       "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
       "greek": false,
@@ -4923,7 +4877,7 @@
     },
     "variants": [
       {
-        "name": "ANTENNA Adventure",
+        "name": "ANTENNA Adventure (1080p)",
         "id": "ANTENNAAdventure.ru@HD",
         "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
         "greek": false,
@@ -4940,7 +4894,7 @@
     ]
   },
   {
-    "id": "antennaamoral.ru@hd",
+    "id": "antennaamoral.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4962,7 +4916,7 @@
     ]
   },
   {
-    "id": "antennakids.ru@hd",
+    "id": "antennakids.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -4974,15 +4928,17 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1024,
+        "width": 1920,
+        "fps": 24.0,
+        "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "aplustv.pk@sd",
+    "id": "aplustv.pk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5002,7 +4958,7 @@
     ]
   },
   {
-    "id": "aqlvoy.uz@sd",
+    "id": "aqlvoy.uz",
     "greek": false,
     "primary": {
       "name": "Aqlvoy (1080p)",
@@ -5038,7 +4994,7 @@
     ]
   },
   {
-    "id": "archivosforenses.us@spain",
+    "id": "archivosforenses.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5060,7 +5016,7 @@
     ]
   },
   {
-    "id": "arena4.hu@sd",
+    "id": "arena4.hu",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5080,10 +5036,10 @@
     ]
   },
   {
-    "id": "arenasport1.sk@sd",
+    "id": "arenasport1.sk",
     "greek": false,
     "primary": {
-      "name": "Arena Sport 1",
+      "name": "Arena Sport 1 (1080p)",
       "id": "ArenaSport1.sk@SD",
       "logo": "https://i.imgur.com/2qf67zW.png",
       "greek": false,
@@ -5099,7 +5055,7 @@
     },
     "variants": [
       {
-        "name": "Arena Sport 1",
+        "name": "Arena Sport 1 (1080p)",
         "id": "ArenaSport1.sk@SD",
         "logo": "https://i.imgur.com/2qf67zW.png",
         "greek": false,
@@ -5116,7 +5072,7 @@
     ]
   },
   {
-    "id": "arenasport1premium.si@sd",
+    "id": "arenasport1premium.si",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5136,7 +5092,7 @@
     ]
   },
   {
-    "id": "arenasport2.sk@sd",
+    "id": "arenasport2.sk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5156,7 +5112,7 @@
     ]
   },
   {
-    "id": "arenasportpremiumm1.mk@sd",
+    "id": "arenasportpremiumm1.mk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5176,7 +5132,7 @@
     ]
   },
   {
-    "id": "arenasportpremiumm2.mk@sd",
+    "id": "arenasportpremiumm2.mk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5196,7 +5152,7 @@
     ]
   },
   {
-    "id": "arenasportpremiumm3.mk@sd",
+    "id": "arenasportpremiumm3.mk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5216,7 +5172,7 @@
     ]
   },
   {
-    "id": "arryadia.ma@sd",
+    "id": "arryadia.ma",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5238,10 +5194,10 @@
     ]
   },
   {
-    "id": "arsenal.ru@sd",
+    "id": "arsenal.ru",
     "greek": false,
     "primary": {
-      "name": "Arsenal (576p)",
+      "name": "Arsenal (1080p)",
       "id": "Arsenal.ru@SD",
       "logo": "https://i.imgur.com/DBpVeb0.png",
       "greek": false,
@@ -5257,7 +5213,7 @@
     },
     "variants": [
       {
-        "name": "Arsenal (576p)",
+        "name": "Arsenal (1080p)",
         "id": "Arsenal.ru@SD",
         "logo": "https://i.imgur.com/DBpVeb0.png",
         "greek": false,
@@ -5274,7 +5230,7 @@
     ]
   },
   {
-    "id": "arutzhayeladim.il@sd",
+    "id": "arutzhayeladim.il",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5296,9 +5252,23 @@
     ]
   },
   {
-    "id": "as3sporttv.ve@sd",
+    "id": "as3sporttv.ve",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "AS3 Sport TV (1080p)",
+      "id": "AS3SportTV.ve@SD",
+      "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
+      "greek": false,
+      "category": "Sports",
+      "source": "IPTV-org sports",
+      "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 30.0,
+      "codec": "h264",
+      "bitrate": 0
+    },
     "variants": [
       {
         "name": "AS3 Sport TV (1080p)",
@@ -5309,8 +5279,8 @@
         "source": "IPTV-org sports",
         "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
         "status": "ok",
-        "height": 480,
-        "width": 854,
+        "height": 1080,
+        "width": 1920,
         "fps": 30.0,
         "codec": "h264",
         "bitrate": 0
@@ -5318,7 +5288,7 @@
     ]
   },
   {
-    "id": "asharqdiscovery.sa@sd",
+    "id": "asharqdiscovery.sa",
     "greek": false,
     "primary": {
       "name": "Asharq Discovery (1080p)",
@@ -5354,7 +5324,7 @@
     ]
   },
   {
-    "id": "asharqdocumentary.sa@sd",
+    "id": "asharqdocumentary.sa",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5367,8 +5337,8 @@
         "source": "IPTV-org documentaries",
         "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
         "status": "ok",
-        "height": 240,
-        "width": 426,
+        "height": 720,
+        "width": 1280,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0
@@ -5376,7 +5346,7 @@
     ]
   },
   {
-    "id": "aspor.tr@sd",
+    "id": "aspor.tr",
     "greek": false,
     "primary": {
       "name": "A Spor SD (1080p)",
@@ -5412,23 +5382,9 @@
     ]
   },
   {
-    "id": "astrahanrusport.ru@sd",
+    "id": "astrahanrusport.ru",
     "greek": false,
-    "primary": {
-      "name": "Astrahan.Ru Sport (720p)",
-      "id": "AstrahanRuSport.ru@SD",
-      "logo": "https://i.imgur.com/BKaEtqL.png",
-      "greek": false,
-      "category": "Sports",
-      "source": "IPTV-org sports",
-      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Astrahan.Ru Sport (720p)",
@@ -5438,17 +5394,15 @@
         "category": "Sports",
         "source": "IPTV-org sports",
         "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "astratv.gr@sd",
+    "id": "astratv.gr",
     "greek": true,
     "primary": {
       "name": "Astra TV (1080p)",
@@ -5484,7 +5438,7 @@
     ]
   },
   {
-    "id": "atfalmawahebtv.sa@sd",
+    "id": "atfalmawahebtv.sa",
     "greek": false,
     "primary": {
       "name": "Atfal & Mawaheb TV (1080p)",
@@ -5520,10 +5474,10 @@
     ]
   },
   {
-    "id": "atglive.se@sd",
+    "id": "atglive.se",
     "greek": false,
     "primary": {
-      "name": "ATG Live (720p)",
+      "name": "ATG Live (1080p)",
       "id": "ATGLive.se@SD",
       "logo": "https://i.imgur.com/bPWFXkL.png",
       "greek": false,
@@ -5539,7 +5493,7 @@
     },
     "variants": [
       {
-        "name": "ATG Live (720p)",
+        "name": "ATG Live (1080p)",
         "id": "ATGLive.se@SD",
         "logo": "https://i.imgur.com/bPWFXkL.png",
         "greek": false,
@@ -5556,7 +5510,7 @@
     ]
   },
   {
-    "id": "atlas.us@sd",
+    "id": "atlas.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5578,7 +5532,7 @@
     ]
   },
   {
-    "id": "autentichistory.de@sd",
+    "id": "autentichistory.de",
     "greek": false,
     "primary": {
       "name": "Autentic History (1080p)",
@@ -5614,7 +5568,7 @@
     ]
   },
   {
-    "id": "avatar.de@gb",
+    "id": "avatar.de",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5636,7 +5590,7 @@
     ]
   },
   {
-    "id": "avatar.se@dk",
+    "id": "avatar.se",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5658,7 +5612,7 @@
     ]
   },
   {
-    "id": "avataralendadeaang.us@br",
+    "id": "avataralendadeaang.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5671,8 +5625,8 @@
         "source": "IPTV-org kids",
         "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
         "status": "ok",
-        "height": 684,
-        "width": 1216,
+        "height": 720,
+        "width": 1280,
         "fps": 30.0,
         "codec": "h264",
         "bitrate": 0
@@ -5680,7 +5634,7 @@
     ]
   },
   {
-    "id": "avatarlaleyendadeaang.us@latam",
+    "id": "avatarlaleyendadeaang.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5702,7 +5656,7 @@
     ]
   },
   {
-    "id": "awapasportstv.sv@sd",
+    "id": "awapasportstv.sv",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5722,7 +5676,7 @@
     ]
   },
   {
-    "id": "aymsports.mx@sd",
+    "id": "aymsports.mx",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5742,7 +5696,7 @@
     ]
   },
   {
-    "id": "aztecadeportesnetwork.mx@sd",
+    "id": "aztecadeportesnetwork.mx",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5762,10 +5716,39 @@
     ]
   },
   {
-    "id": "babyfirst.us@spanish",
+    "id": "babyfirst.us",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "BabyFirst (1080p)",
+      "id": "BabyFirst.us@US",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "greek": false,
+      "category": "Children",
+      "source": "IPTV-org kids",
+      "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0
+    },
     "variants": [
+      {
+        "name": "BabyFirst (1080p)",
+        "id": "BabyFirst.us@US",
+        "logo": "https://i.imgur.com/WxLHBwu.png",
+        "greek": false,
+        "category": "Children",
+        "source": "IPTV-org kids",
+        "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
+        "bitrate": 0
+      },
       {
         "name": "BabyFirst Spanish (1080p)",
         "id": "BabyFirst.us@Spanish",
@@ -5784,43 +5767,7 @@
     ]
   },
   {
-    "id": "babyfirst.us@us",
-    "greek": false,
-    "primary": {
-      "name": "BabyFirst (720p)",
-      "id": "BabyFirst.us@US",
-      "logo": "https://i.imgur.com/WxLHBwu.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
-    "variants": [
-      {
-        "name": "BabyFirst (720p)",
-        "id": "BabyFirst.us@US",
-        "logo": "https://i.imgur.com/WxLHBwu.png",
-        "greek": false,
-        "category": "Children",
-        "source": "IPTV-org kids",
-        "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 25.0,
-        "codec": "h264",
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "babysharktv.us@sd",
+    "id": "babysharktv.us",
     "greek": false,
     "primary": {
       "name": "Baby Shark TV (1080p)",
@@ -5856,7 +5803,7 @@
     ]
   },
   {
-    "id": "babytime.ru@sd",
+    "id": "babytime.ru",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5878,7 +5825,7 @@
     ]
   },
   {
-    "id": "babytv.uk@latinamerica",
+    "id": "babytv.uk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5894,14 +5841,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "babytv.uk@turkiye",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "BabyTV Turkiye [Geo-blocked]",
         "id": "BabyTV.uk@Turkiye",
@@ -5918,7 +5858,7 @@
     ]
   },
   {
-    "id": "backstage.us@sd",
+    "id": "backstage.us",
     "greek": false,
     "primary": {
       "name": "Backstage (1080p)",
@@ -5954,7 +5894,7 @@
     ]
   },
   {
-    "id": "bahrainsports1.bh@sd",
+    "id": "bahrainsports1.bh",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5976,7 +5916,7 @@
     ]
   },
   {
-    "id": "bahrainsports2.bh@sd",
+    "id": "bahrainsports2.bh",
     "greek": false,
     "primary": null,
     "variants": [
@@ -5998,10 +5938,23 @@
     ]
   },
   {
-    "id": "balapan.kz@hd",
+    "id": "balapan.kz",
     "greek": false,
     "primary": null,
     "variants": [
+      {
+        "name": "Balapan (576p)",
+        "id": "Balapan.kz@SD",
+        "logo": "https://vote.rtrk.kz/img/balapan-logo.png",
+        "greek": false,
+        "category": "Children",
+        "source": "IPTV-org kids",
+        "url": "https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0
+      },
       {
         "name": "Balapan HD (1080p)",
         "id": "Balapan.kz@HD",
@@ -6018,43 +5971,9 @@
     ]
   },
   {
-    "id": "balapan.kz@sd",
+    "id": "balapaninternational.kz",
     "greek": false,
     "primary": null,
-    "variants": [
-      {
-        "name": "Balapan (576p)",
-        "id": "Balapan.kz@SD",
-        "logo": "https://vote.rtrk.kz/img/balapan-logo.png",
-        "greek": false,
-        "category": "Children",
-        "source": "IPTV-org kids",
-        "url": "https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "balapaninternational.kz@sd",
-    "greek": false,
-    "primary": {
-      "name": "Balapan International (1080p)",
-      "id": "BalapanInternational.kz@SD",
-      "logo": "https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
     "variants": [
       {
         "name": "Balapan International (1080p)",
@@ -6064,17 +5983,15 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "bandsports.br@sd",
+    "id": "bandsports.br",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6094,7 +6011,7 @@
     ]
   },
   {
-    "id": "barazatv.gr@sd",
+    "id": "barazatv.gr",
     "greek": true,
     "primary": {
       "name": "Baraza TV (1080p)",
@@ -6130,10 +6047,10 @@
     ]
   },
   {
-    "id": "barazatvdeephouse.gr@sd",
+    "id": "barazatvdeephouse.gr",
     "greek": true,
     "primary": {
-      "name": "Baraza TV Deep House (720p)",
+      "name": "Baraza TV Deep House (1080p)",
       "id": "BarazaTVDeepHouse.gr@SD",
       "logo": "https://i.imgur.com/TZ1unwF.png",
       "greek": true,
@@ -6149,7 +6066,7 @@
     },
     "variants": [
       {
-        "name": "Baraza TV Deep House (720p)",
+        "name": "Baraza TV Deep House (1080p)",
         "id": "BarazaTVDeepHouse.gr@SD",
         "logo": "https://i.imgur.com/TZ1unwF.png",
         "greek": true,
@@ -6166,10 +6083,10 @@
     ]
   },
   {
-    "id": "barazatvrelaxing.gr@sd",
+    "id": "barazatvrelaxing.gr",
     "greek": true,
     "primary": {
-      "name": "Baraza TV Relaxing (720p)",
+      "name": "Baraza TV Relaxing (1080p)",
       "id": "BarazaTVRelaxing.gr@SD",
       "logo": "https://i.imgur.com/TZ1unwF.png",
       "greek": true,
@@ -6185,7 +6102,7 @@
     },
     "variants": [
       {
-        "name": "Baraza TV Relaxing (720p)",
+        "name": "Baraza TV Relaxing (1080p)",
         "id": "BarazaTVRelaxing.gr@SD",
         "logo": "https://i.imgur.com/TZ1unwF.png",
         "greek": true,
@@ -6202,7 +6119,7 @@
     ]
   },
   {
-    "id": "bbcearth.uk@czechia",
+    "id": "bbcearth.uk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6218,14 +6135,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "bbcearth.uk@hungary",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "BBC Earth Hungary",
         "id": "BBCEarth.uk@Hungary",
@@ -6238,14 +6148,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "bbcearth.uk@romania",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "BBC Earth Romania (576i)",
         "id": "BBCEarth.uk@Romania",
@@ -6258,14 +6161,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "bbcearth.uk@turkiye",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "BBC Earth Turkiye",
         "id": "BBCEarth.uk@Turkiye",
@@ -6278,14 +6174,7 @@
         "height": 0,
         "fps": 0,
         "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "bbcearth.uk@us",
-    "greek": false,
-    "primary": null,
-    "variants": [
+      },
       {
         "name": "BBC Earth US (1080p)",
         "id": "BBCEarth.uk@US",
@@ -6302,7 +6191,7 @@
     ]
   },
   {
-    "id": "bbcfour.uk@uk",
+    "id": "bbcfour.uk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6322,7 +6211,7 @@
     ]
   },
   {
-    "id": "bbcfourcbeebies.uk@hd",
+    "id": "bbcfourcbeebies.uk",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6342,7 +6231,7 @@
     ]
   },
   {
-    "id": "beinsports1.qa@france",
+    "id": "beinsports1.qa",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6362,7 +6251,7 @@
     ]
   },
   {
-    "id": "beinsports1turk.tr@sd",
+    "id": "beinsports1turk.tr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6382,7 +6271,7 @@
     ]
   },
   {
-    "id": "beinsportsenglish1.qa@sd",
+    "id": "beinsportsenglish1.qa",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6404,7 +6293,7 @@
     ]
   },
   {
-    "id": "beinsportsenglish2.qa@sd",
+    "id": "beinsportsenglish2.qa",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6426,7 +6315,7 @@
     ]
   },
   {
-    "id": "bejoykids.it@hd",
+    "id": "bejoykids.it",
     "greek": false,
     "primary": {
       "name": "BeJoy.kids (1080p)",
@@ -6462,7 +6351,7 @@
     ]
   },
   {
-    "id": "benintvjunior.bj@sd",
+    "id": "benintvjunior.bj",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6482,10 +6371,10 @@
     ]
   },
   {
-    "id": "besttv.gr@sd",
+    "id": "besttv.gr",
     "greek": true,
     "primary": {
-      "name": "Best TV (720p) [Not 24/7]",
+      "name": "Best TV [Not 24/7] (1080p)",
       "id": "BestTV.gr@SD",
       "logo": "https://i.imgur.com/AeeeDUc.png",
       "greek": true,
@@ -6501,7 +6390,7 @@
     },
     "variants": [
       {
-        "name": "Best TV (720p) [Not 24/7]",
+        "name": "Best TV [Not 24/7] (1080p)",
         "id": "BestTV.gr@SD",
         "logo": "https://i.imgur.com/AeeeDUc.png",
         "greek": true,
@@ -6518,7 +6407,7 @@
     ]
   },
   {
-    "id": "bilimilim.kg@sd",
+    "id": "bilimilim.kg",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6538,7 +6427,7 @@
     ]
   },
   {
-    "id": "biznetkids.id@sd",
+    "id": "biznetkids.id",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6558,43 +6447,7 @@
     ]
   },
   {
-    "id": "bloombergoriginals.us@sd",
-    "greek": false,
-    "primary": {
-      "name": "Bloomberg Originals SD (1080p)",
-      "id": "BloombergOriginals.us@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
-      "greek": false,
-      "category": "Documentaries",
-      "source": "IPTV-org documentaries",
-      "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 29.97002997002997,
-      "codec": "h264",
-      "bitrate": 0
-    },
-    "variants": [
-      {
-        "name": "Bloomberg Originals SD (1080p)",
-        "id": "BloombergOriginals.us@SD",
-        "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
-        "greek": false,
-        "category": "Documentaries",
-        "source": "IPTV-org documentaries",
-        "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 29.97002997002997,
-        "codec": "h264",
-        "bitrate": 0
-      }
-    ]
-  },
-  {
-    "id": "bloombergoriginals.us@us",
+    "id": "bloombergoriginals.us",
     "greek": false,
     "primary": {
       "name": "Bloomberg Originals (1080p)",
@@ -6626,11 +6479,26 @@
         "fps": 29.97002997002997,
         "codec": "h264",
         "bitrate": 0
+      },
+      {
+        "name": "Bloomberg Originals SD (1080p)",
+        "id": "BloombergOriginals.us@SD",
+        "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
+        "greek": false,
+        "category": "Documentaries",
+        "source": "IPTV-org documentaries",
+        "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 29.97002997002997,
+        "codec": "h264",
+        "bitrate": 0
       }
     ]
   },
   {
-    "id": "blueskytv.gr@sd",
+    "id": "blueskytv.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -6650,7 +6518,7 @@
     ]
   },
   {
-    "id": "bobesponja.de@es",
+    "id": "bobesponja.de",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6672,7 +6540,7 @@
     ]
   },
   {
-    "id": "bobesponjacalcaquadrada.us@br",
+    "id": "bobesponjacalcaquadrada.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6694,7 +6562,7 @@
     ]
   },
   {
-    "id": "bobesponjapantalonescuadrados.us@latam",
+    "id": "bobesponjapantalonescuadrados.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6716,7 +6584,7 @@
     ]
   },
   {
-    "id": "britboxmysteries.us@sd",
+    "id": "britboxmysteries.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6736,7 +6604,7 @@
     ]
   },
   {
-    "id": "btbinfo.pl@sd",
+    "id": "btbinfo.pl",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6758,7 +6626,7 @@
     ]
   },
   {
-    "id": "btltv.nl@sd",
+    "id": "btltv.nl",
     "greek": true,
     "primary": null,
     "variants": [
@@ -6778,7 +6646,7 @@
     ]
   },
   {
-    "id": "cctv9.cn@sd",
+    "id": "cctv9.cn",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6798,7 +6666,7 @@
     ]
   },
   {
-    "id": "cctvweapontechnology.cn@hd",
+    "id": "cctvweapontechnology.cn",
     "greek": false,
     "primary": {
       "name": "CCTV-Weapon & Technology (1080p)",
@@ -6834,7 +6702,7 @@
     ]
   },
   {
-    "id": "centertv.gr@sd",
+    "id": "centertv.gr",
     "greek": true,
     "primary": {
       "name": "Center TV (1080p)",
@@ -6870,7 +6738,7 @@
     ]
   },
   {
-    "id": "cetv3.cn@sd",
+    "id": "cetv3.cn",
     "greek": false,
     "primary": null,
     "variants": [
@@ -6892,7 +6760,7 @@
     ]
   },
   {
-    "id": "cgtndocumentary.cn@sd",
+    "id": "cgtndocumentary.cn",
     "greek": false,
     "primary": {
       "name": "CGTN Documentary (1080p)",
@@ -6928,7 +6796,7 @@
     ]
   },
   {
-    "id": "channel8.gr@hd",
+    "id": "channel8.gr",
     "greek": true,
     "primary": {
       "name": "Channel 8 (Greece) (1080p)",
@@ -6964,7 +6832,7 @@
     ]
   },
   {
-    "id": "chinaenvivo.cn@sd",
+    "id": "chinaenvivo.cn",
     "greek": false,
     "primary": {
       "name": "China en Vivo (1080p)",
@@ -7000,7 +6868,7 @@
     ]
   },
   {
-    "id": "chinatravel.cn@sd",
+    "id": "chinatravel.cn",
     "greek": false,
     "primary": {
       "name": "China Travel (1080p)",
@@ -7036,7 +6904,7 @@
     ]
   },
   {
-    "id": "chinemerveille.cn@sd",
+    "id": "chinemerveille.cn",
     "greek": false,
     "primary": {
       "name": "Chine Merveille (1080p)",
@@ -7072,7 +6940,7 @@
     ]
   },
   {
-    "id": "choice.gr@sd",
+    "id": "choice.gr",
     "greek": true,
     "primary": {
       "name": "Choice (1080p)",
@@ -7108,10 +6976,10 @@
     ]
   },
   {
-    "id": "cityedenkinodok.ru@hd",
+    "id": "cityedenkinodok.ru",
     "greek": false,
     "primary": {
-      "name": "City Eden KinoDok [Not 24/7]",
+      "name": "City Eden KinoDok [Not 24/7] (1080p)",
       "id": "CityEdenKinoDok.ru@HD",
       "logo": "https://i.imgur.com/itRbMX3.png",
       "greek": false,
@@ -7127,7 +6995,7 @@
     },
     "variants": [
       {
-        "name": "City Eden KinoDok [Not 24/7]",
+        "name": "City Eden KinoDok [Not 24/7] (1080p)",
         "id": "CityEdenKinoDok.ru@HD",
         "logo": "https://i.imgur.com/itRbMX3.png",
         "greek": false,
@@ -7144,7 +7012,7 @@
     ]
   },
   {
-    "id": "closeupchina.cn@sd",
+    "id": "closeupchina.cn",
     "greek": false,
     "primary": {
       "name": "Close-Up China (1080p)",
@@ -7180,7 +7048,7 @@
     ]
   },
   {
-    "id": "cnaoriginals.sg@sd",
+    "id": "cnaoriginals.sg",
     "greek": false,
     "primary": {
       "name": "CNA Originals (1080p)",
@@ -7216,7 +7084,7 @@
     ]
   },
   {
-    "id": "cndfilmdiscoverychannel.cn@sd",
+    "id": "cndfilmdiscoverychannel.cn",
     "greek": false,
     "primary": null,
     "variants": [
@@ -7236,7 +7104,7 @@
     ]
   },
   {
-    "id": "corfuchannel.gr@sd",
+    "id": "corfuchannel.gr",
     "greek": true,
     "primary": {
       "name": "Corfu Channel (720p)",
@@ -7272,7 +7140,7 @@
     ]
   },
   {
-    "id": "courttv.us@sd",
+    "id": "courttv.us",
     "greek": false,
     "primary": null,
     "variants": [
@@ -7292,10 +7160,10 @@
     ]
   },
   {
-    "id": "deltatv.gr@sd",
+    "id": "deltatv.gr",
     "greek": true,
     "primary": {
-      "name": "DELTA TV (720p)",
+      "name": "DELTA TV (1080p)",
       "id": "DELTATV.gr@SD",
       "logo": "https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png",
       "greek": true,
@@ -7311,7 +7179,7 @@
     },
     "variants": [
       {
-        "name": "DELTA TV (720p)",
+        "name": "DELTA TV (1080p)",
         "id": "DELTATV.gr@SD",
         "logo": "https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png",
         "greek": true,
@@ -7328,7 +7196,7 @@
     ]
   },
   {
-    "id": "disneychannelemea.uk@sd",
+    "id": "disneychannelemea.uk",
     "greek": true,
     "primary": {
       "name": "Disney Channel EMEA (576p)",
@@ -7364,7 +7232,7 @@
     ]
   },
   {
-    "id": "ecclesiatv.gr@sd",
+    "id": "ecclesiatv.gr",
     "greek": true,
     "primary": {
       "name": "Ecclesia TV (Greece) (1080p)",
@@ -7400,23 +7268,9 @@
     ]
   },
   {
-    "id": "egnatiatv.gr@sd",
+    "id": "egnatiatv.gr",
     "greek": true,
-    "primary": {
-      "name": "Egnatia TV (576p)",
-      "id": "EgnatiaTV.gr@SD",
-      "logo": "https://i.imgur.com/zuyYIca.png",
-      "greek": true,
-      "category": "Greek national",
-      "source": "IPTV-org Greece",
-      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-      "status": "ok",
-      "height": 576,
-      "width": 1024,
-      "fps": 50.0,
-      "codec": "h264",
-      "bitrate": 0
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Egnatia TV (576p)",
@@ -7426,17 +7280,15 @@
         "category": "Greek national",
         "source": "IPTV-org Greece",
         "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
-        "status": "ok",
-        "height": 576,
-        "width": 1024,
-        "fps": 50.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "ellinikosfm.gr@sd",
+    "id": "ellinikosfm.gr",
     "greek": true,
     "primary": {
       "name": "Ellinikos FM (720p)",
@@ -7472,7 +7324,7 @@
     ]
   },
   {
-    "id": "enachannel.gr@sd",
+    "id": "enachannel.gr",
     "greek": true,
     "primary": {
       "name": "ENA Channel (1080p)",
@@ -7508,7 +7360,7 @@
     ]
   },
   {
-    "id": "epilogestv.gr@sd",
+    "id": "epilogestv.gr",
     "greek": true,
     "primary": {
       "name": "Epiloges TV (480p)",
@@ -7544,7 +7396,7 @@
     ]
   },
   {
-    "id": "epirustv1.gr@sd",
+    "id": "epirustv1.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -7564,7 +7416,7 @@
     ]
   },
   {
-    "id": "epsilontv.gr@sd",
+    "id": "epsilontv.gr",
     "greek": true,
     "primary": {
       "name": "Epsilon TV (1080p)",
@@ -7600,7 +7452,7 @@
     ]
   },
   {
-    "id": "ertcosmos.gr@sd",
+    "id": "ertcosmos.gr",
     "greek": true,
     "primary": {
       "name": "ERT Cosmos (1080p)",
@@ -7615,7 +7467,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5025811
+      "bitrate": 5074501
     },
     "variants": [
       {
@@ -7631,12 +7483,12 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5025811
+        "bitrate": 5074501
       }
     ]
   },
   {
-    "id": "ertkids.gr@hd",
+    "id": "ertkids.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -7656,7 +7508,7 @@
     ]
   },
   {
-    "id": "ertnews.gr@hd",
+    "id": "ertnews.gr",
     "greek": true,
     "primary": {
       "name": "ERT News HD (1080p)",
@@ -7671,7 +7523,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5856208
+      "bitrate": 5920926
     },
     "variants": [
       {
@@ -7687,15 +7539,15 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5856208
+        "bitrate": 5920926
       }
     ]
   },
   {
-    "id": "eurotv.gr@sd",
+    "id": "eurotv.gr",
     "greek": true,
     "primary": {
-      "name": "Euro TV (Greece) (480p)",
+      "name": "Euro TV (Greece) (432p)",
       "id": "EuroTV.gr@SD",
       "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
       "greek": true,
@@ -7711,7 +7563,7 @@
     },
     "variants": [
       {
-        "name": "Euro TV (Greece) (480p)",
+        "name": "Euro TV (Greece) (432p)",
         "id": "EuroTV.gr@SD",
         "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
         "greek": true,
@@ -7728,7 +7580,7 @@
     ]
   },
   {
-    "id": "extrapronews.gr@sd",
+    "id": "extrapronews.gr",
     "greek": true,
     "primary": {
       "name": "Extra ProNews (576p)",
@@ -7764,10 +7616,10 @@
     ]
   },
   {
-    "id": "farostv2.gr@sd",
+    "id": "farostv2.gr",
     "greek": true,
     "primary": {
-      "name": "Faros TV2 (480p) [Geo-blocked]",
+      "name": "Faros TV2 [Geo-blocked] (480p)",
       "id": "FarosTV2.gr@SD",
       "logo": "https://i.imgur.com/7xtz1Jo.png",
       "greek": true,
@@ -7783,7 +7635,7 @@
     },
     "variants": [
       {
-        "name": "Faros TV2 (480p) [Geo-blocked]",
+        "name": "Faros TV2 [Geo-blocked] (480p)",
         "id": "FarosTV2.gr@SD",
         "logo": "https://i.imgur.com/7xtz1Jo.png",
         "greek": true,
@@ -7800,10 +7652,10 @@
     ]
   },
   {
-    "id": "gnomitv.gr@sd",
+    "id": "gnomitv.gr",
     "greek": true,
     "primary": {
-      "name": "Gnomi TV (1080p)",
+      "name": "Gnomi TV (720p)",
       "id": "GnomiTV.gr@SD",
       "logo": "https://i.ibb.co/ZNCXr79/gnomi-logo.png",
       "greek": true,
@@ -7819,7 +7671,7 @@
     },
     "variants": [
       {
-        "name": "Gnomi TV (1080p)",
+        "name": "Gnomi TV (720p)",
         "id": "GnomiTV.gr@SD",
         "logo": "https://i.ibb.co/ZNCXr79/gnomi-logo.png",
         "greek": true,
@@ -7836,10 +7688,10 @@
     ]
   },
   {
-    "id": "groovytv.gr@sd",
+    "id": "groovytv.gr",
     "greek": true,
     "primary": {
-      "name": "Groovy TV (360p)",
+      "name": "Groovy TV (800p)",
       "id": "GroovyTV.gr@SD",
       "logo": "https://i.imgur.com/ZYNQuf1.png",
       "greek": true,
@@ -7855,7 +7707,7 @@
     },
     "variants": [
       {
-        "name": "Groovy TV (360p)",
+        "name": "Groovy TV (800p)",
         "id": "GroovyTV.gr@SD",
         "logo": "https://i.imgur.com/ZYNQuf1.png",
         "greek": true,
@@ -7872,7 +7724,7 @@
     ]
   },
   {
-    "id": "hellenicparliamenttv.gr@sd",
+    "id": "hellenicparliamenttv.gr",
     "greek": true,
     "primary": {
       "name": "Hellenic Parliament TV (1080p)",
@@ -7887,7 +7739,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 4943019
+      "bitrate": 4966108
     },
     "variants": [
       {
@@ -7903,15 +7755,15 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 4943019
+        "bitrate": 4966108
       }
     ]
   },
   {
-    "id": "hellenictv.uk@sd",
+    "id": "hellenictv.uk",
     "greek": true,
     "primary": {
-      "name": "Hellenic TV (720p) [Not 24/7]",
+      "name": "Hellenic TV [Not 24/7] (1080p)",
       "id": "HellenicTV.uk@SD",
       "logo": "https://i.imgur.com/NE7ddhC.png",
       "greek": true,
@@ -7927,7 +7779,7 @@
     },
     "variants": [
       {
-        "name": "Hellenic TV (720p) [Not 24/7]",
+        "name": "Hellenic TV [Not 24/7] (1080p)",
         "id": "HellenicTV.uk@SD",
         "logo": "https://i.imgur.com/NE7ddhC.png",
         "greek": true,
@@ -7944,10 +7796,10 @@
     ]
   },
   {
-    "id": "hightv.gr@sd",
+    "id": "hightv.gr",
     "greek": true,
     "primary": {
-      "name": "High TV (720p) [Not 24/7]",
+      "name": "High TV [Not 24/7] (720p)",
       "id": "HighTV.gr@SD",
       "logo": "https://i.imgur.com/8gHuwt7.png",
       "greek": true,
@@ -7963,7 +7815,7 @@
     },
     "variants": [
       {
-        "name": "High TV (720p) [Not 24/7]",
+        "name": "High TV [Not 24/7] (720p)",
         "id": "HighTV.gr@SD",
         "logo": "https://i.imgur.com/8gHuwt7.png",
         "greek": true,
@@ -7980,7 +7832,7 @@
     ]
   },
   {
-    "id": "hlektratv.gr@sd",
+    "id": "hlektratv.gr",
     "greek": true,
     "primary": {
       "name": "Hlektra TV (1080p)",
@@ -8016,10 +7868,10 @@
     ]
   },
   {
-    "id": "ioniantv.gr@sd",
+    "id": "ioniantv.gr",
     "greek": true,
     "primary": {
-      "name": "Ionian TV (1080p) [Not 24/7]",
+      "name": "Ionian TV [Not 24/7] (720p)",
       "id": "IonianTV.gr@SD",
       "logo": "https://i.imgur.com/JILN3kS.png",
       "greek": true,
@@ -8035,7 +7887,7 @@
     },
     "variants": [
       {
-        "name": "Ionian TV (1080p) [Not 24/7]",
+        "name": "Ionian TV [Not 24/7] (720p)",
         "id": "IonianTV.gr@SD",
         "logo": "https://i.imgur.com/JILN3kS.png",
         "greek": true,
@@ -8052,7 +7904,7 @@
     ]
   },
   {
-    "id": "kontrachannel.gr@sd",
+    "id": "kontrachannel.gr",
     "greek": true,
     "primary": {
       "name": "Kontra Channel (1080p)",
@@ -8088,7 +7940,7 @@
     ]
   },
   {
-    "id": "kostv.gr@sd",
+    "id": "kostv.gr",
     "greek": true,
     "primary": {
       "name": "Kos TV (720p)",
@@ -8124,7 +7976,7 @@
     ]
   },
   {
-    "id": "krititv.gr@sd",
+    "id": "krititv.gr",
     "greek": true,
     "primary": {
       "name": "Kriti TV (1080p)",
@@ -8160,7 +8012,7 @@
     ]
   },
   {
-    "id": "lepantotv.gr@sd",
+    "id": "lepantotv.gr",
     "greek": true,
     "primary": {
       "name": "Lepanto TV (1080p)",
@@ -8196,7 +8048,7 @@
     ]
   },
   {
-    "id": "meganews.gr@hd",
+    "id": "meganews.gr",
     "greek": true,
     "primary": {
       "name": "Mega News (720p)",
@@ -8232,7 +8084,7 @@
     ]
   },
   {
-    "id": "mesogeiostv.gr@sd",
+    "id": "mesogeiostv.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -8252,7 +8104,7 @@
     ]
   },
   {
-    "id": "messatidatv.gr@sd",
+    "id": "messatidatv.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -8272,7 +8124,7 @@
     ]
   },
   {
-    "id": "naftemporikitv.gr@hd",
+    "id": "naftemporikitv.gr",
     "greek": true,
     "primary": {
       "name": "Naftemporiki TV (1080p)",
@@ -8308,7 +8160,7 @@
     ]
   },
   {
-    "id": "neatv.gr@sd",
+    "id": "neatv.gr",
     "greek": true,
     "primary": {
       "name": "Nea TV (720p)",
@@ -8344,7 +8196,7 @@
     ]
   },
   {
-    "id": "notioitv.gr@sd",
+    "id": "notioitv.gr",
     "greek": true,
     "primary": {
       "name": "Notioi TV (1080p)",
@@ -8380,10 +8232,10 @@
     ]
   },
   {
-    "id": "nrg91.gr@sd",
+    "id": "nrg91.gr",
     "greek": true,
     "primary": {
-      "name": "NRG 91 (720p) [Not 24/7]",
+      "name": "NRG 91 [Not 24/7] (720p)",
       "id": "NRG91.gr@SD",
       "logo": "https://i.imgur.com/1Zl1OJ5.png",
       "greek": true,
@@ -8399,7 +8251,7 @@
     },
     "variants": [
       {
-        "name": "NRG 91 (720p) [Not 24/7]",
+        "name": "NRG 91 [Not 24/7] (720p)",
         "id": "NRG91.gr@SD",
         "logo": "https://i.imgur.com/1Zl1OJ5.png",
         "greek": true,
@@ -8416,10 +8268,10 @@
     ]
   },
   {
-    "id": "onechannel.gr@hd",
+    "id": "onechannel.gr",
     "greek": true,
     "primary": {
-      "name": "One Channel (1080p) [Geo-blocked]",
+      "name": "One Channel [Geo-blocked] (1080p)",
       "id": "OneChannel.gr@HD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",
       "greek": true,
@@ -8435,7 +8287,7 @@
     },
     "variants": [
       {
-        "name": "One Channel (1080p) [Geo-blocked]",
+        "name": "One Channel [Geo-blocked] (1080p)",
         "id": "OneChannel.gr@HD",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",
         "greek": true,
@@ -8452,7 +8304,7 @@
     ]
   },
   {
-    "id": "opa.cr@sd",
+    "id": "opa.cr",
     "greek": false,
     "primary": null,
     "variants": [
@@ -8474,7 +8326,7 @@
     ]
   },
   {
-    "id": "opentv.gr@hd",
+    "id": "opentv.gr",
     "greek": true,
     "primary": {
       "name": "Open TV HD (720p)",
@@ -8510,10 +8362,10 @@
     ]
   },
   {
-    "id": "paniktv.gr@sd",
+    "id": "paniktv.gr",
     "greek": true,
     "primary": {
-      "name": "Panik TV (1080p)",
+      "name": "Panik TV (720p)",
       "id": "PanikTV.gr@SD",
       "logo": "https://i.imgur.com/13C3CPr.png",
       "greek": true,
@@ -8529,7 +8381,7 @@
     },
     "variants": [
       {
-        "name": "Panik TV (1080p)",
+        "name": "Panik TV (720p)",
         "id": "PanikTV.gr@SD",
         "logo": "https://i.imgur.com/13C3CPr.png",
         "greek": true,
@@ -8546,10 +8398,10 @@
     ]
   },
   {
-    "id": "pellatv.gr@sd",
+    "id": "pellatv.gr",
     "greek": true,
     "primary": {
-      "name": "Pella TV (576p) [Not 24/7]",
+      "name": "Pella TV [Not 24/7] (720p)",
       "id": "PellaTV.gr@SD",
       "logo": "https://i.imgur.com/JnDXKZo.png",
       "greek": true,
@@ -8565,7 +8417,7 @@
     },
     "variants": [
       {
-        "name": "Pella TV (576p) [Not 24/7]",
+        "name": "Pella TV [Not 24/7] (720p)",
         "id": "PellaTV.gr@SD",
         "logo": "https://i.imgur.com/JnDXKZo.png",
         "greek": true,
@@ -8582,10 +8434,10 @@
     ]
   },
   {
-    "id": "playtv.gr@sd",
+    "id": "playtv.gr",
     "greek": true,
     "primary": {
-      "name": "Play TV (Greece) (480p) [Not 24/7]",
+      "name": "Play TV (Greece) [Not 24/7] (360p)",
       "id": "PlayTV.gr@SD",
       "logo": "https://i.imgur.com/JWFOYuD.png",
       "greek": true,
@@ -8593,15 +8445,15 @@
       "source": "IPTV-org Greece",
       "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
       "status": "ok",
-      "height": 480,
-      "width": 854,
-      "fps": 30.0,
+      "height": 360,
+      "width": 640,
+      "fps": 25.0,
       "codec": "h264",
       "bitrate": 0
     },
     "variants": [
       {
-        "name": "Play TV (Greece) (480p) [Not 24/7]",
+        "name": "Play TV (Greece) [Not 24/7] (360p)",
         "id": "PlayTV.gr@SD",
         "logo": "https://i.imgur.com/JWFOYuD.png",
         "greek": true,
@@ -8609,16 +8461,16 @@
         "source": "IPTV-org Greece",
         "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
         "status": "ok",
-        "height": 480,
-        "width": 854,
-        "fps": 30.0,
+        "height": 360,
+        "width": 640,
+        "fps": 25.0,
         "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "plusmaisum.br@hd",
+    "id": "plusmaisum.br",
     "greek": false,
     "primary": null,
     "variants": [
@@ -8640,7 +8492,7 @@
     ]
   },
   {
-    "id": "pronewstv.gr@sd",
+    "id": "pronewstv.gr",
     "greek": true,
     "primary": {
       "name": "Pronews TV (720p)",
@@ -8676,7 +8528,7 @@
     ]
   },
   {
-    "id": "realmusictv.gr@sd",
+    "id": "realmusictv.gr",
     "greek": true,
     "primary": {
       "name": "Real Music TV (720p)",
@@ -8689,7 +8541,7 @@
       "status": "ok",
       "height": 720,
       "width": 1280,
-      "fps": 25.0,
+      "fps": 23.976023976023978,
       "codec": "h264",
       "bitrate": 0
     },
@@ -8705,14 +8557,14 @@
         "status": "ok",
         "height": 720,
         "width": 1280,
-        "fps": 25.0,
+        "fps": 23.976023976023978,
         "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "red.ru@hd",
+    "id": "red.ru",
     "greek": false,
     "primary": {
       "name": ".red HD (1080p)",
@@ -8748,7 +8600,7 @@
     ]
   },
   {
-    "id": "reloadplay.gr@sd",
+    "id": "reloadplay.gr",
     "greek": true,
     "primary": {
       "name": "Reload Play (720p)",
@@ -8761,7 +8613,7 @@
       "status": "ok",
       "height": 720,
       "width": 1280,
-      "fps": 24.0,
+      "fps": 25.0,
       "codec": "h264",
       "bitrate": 0
     },
@@ -8777,17 +8629,17 @@
         "status": "ok",
         "height": 720,
         "width": 1280,
-        "fps": 24.0,
+        "fps": 25.0,
         "codec": "h264",
         "bitrate": 0
       }
     ]
   },
   {
-    "id": "samiakitv.gr@sd",
+    "id": "samiakitv.gr",
     "greek": true,
     "primary": {
-      "name": "Samiaki TV (540p) [Not 24/7]",
+      "name": "Samiaki TV [Not 24/7] (540p)",
       "id": "SamiakiTV.gr@SD",
       "logo": "https://i.imgur.com/9Pf1we6.png",
       "greek": true,
@@ -8803,7 +8655,7 @@
     },
     "variants": [
       {
-        "name": "Samiaki TV (540p) [Not 24/7]",
+        "name": "Samiaki TV [Not 24/7] (540p)",
         "id": "SamiakiTV.gr@SD",
         "logo": "https://i.imgur.com/9Pf1we6.png",
         "greek": true,
@@ -8820,7 +8672,7 @@
     ]
   },
   {
-    "id": "skaitv.gr@sd",
+    "id": "skaitv.gr",
     "greek": true,
     "primary": {
       "name": "Skai TV (720p)",
@@ -8856,7 +8708,7 @@
     ]
   },
   {
-    "id": "starchannel.gr@sd",
+    "id": "starchannel.gr",
     "greek": true,
     "primary": {
       "name": "Star Channel (Greece) (1080p)",
@@ -8892,7 +8744,7 @@
     ]
   },
   {
-    "id": "starkentrikiselladas.gr@sd",
+    "id": "starkentrikiselladas.gr",
     "greek": true,
     "primary": {
       "name": "Star Kentrikis Elladas (1080p)",
@@ -8928,10 +8780,10 @@
     ]
   },
   {
-    "id": "syrostv1.gr@sd",
+    "id": "syrostv1.gr",
     "greek": true,
     "primary": {
-      "name": "Syros TV1 (720p)",
+      "name": "Syros TV1 (1080p)",
       "id": "SyrosTV1.gr@SD",
       "logo": "https://i.imgur.com/arQe5qS.png",
       "greek": true,
@@ -8947,7 +8799,7 @@
     },
     "variants": [
       {
-        "name": "Syros TV1 (720p)",
+        "name": "Syros TV1 (1080p)",
         "id": "SyrosTV1.gr@SD",
         "logo": "https://i.imgur.com/arQe5qS.png",
         "greek": true,
@@ -8964,7 +8816,7 @@
     ]
   },
   {
-    "id": "telekriti.gr@sd",
+    "id": "telekriti.gr",
     "greek": true,
     "primary": null,
     "variants": [
@@ -8984,7 +8836,7 @@
     ]
   },
   {
-    "id": "thrakinettv.gr@sd",
+    "id": "thrakinettv.gr",
     "greek": true,
     "primary": {
       "name": "Thraki Net TV (1080p)",
@@ -9020,7 +8872,7 @@
     ]
   },
   {
-    "id": "topchannel.gr@sd",
+    "id": "topchannel.gr",
     "greek": true,
     "primary": {
       "name": "Top Channel (720p)",
@@ -9056,7 +8908,7 @@
     ]
   },
   {
-    "id": "trt.gr@sd",
+    "id": "trt.gr",
     "greek": true,
     "primary": {
       "name": "TRT (Greece) (720p)",
@@ -9092,7 +8944,7 @@
     ]
   },
   {
-    "id": "tv100.gr@sd",
+    "id": "tv100.gr",
     "greek": true,
     "primary": {
       "name": "TV 100 (Greece) (720p)",
@@ -9128,10 +8980,10 @@
     ]
   },
   {
-    "id": "tvcreta.gr@sd",
+    "id": "tvcreta.gr",
     "greek": true,
     "primary": {
-      "name": "TV Creta (540p) [Not 24/7]",
+      "name": "TV Creta [Not 24/7] (540p)",
       "id": "TVCreta.gr@SD",
       "logo": "https://i.imgur.com/CpIeJyt.png",
       "greek": true,
@@ -9147,7 +8999,7 @@
     },
     "variants": [
       {
-        "name": "TV Creta (540p) [Not 24/7]",
+        "name": "TV Creta [Not 24/7] (540p)",
         "id": "TVCreta.gr@SD",
         "logo": "https://i.imgur.com/CpIeJyt.png",
         "greek": true,
@@ -9164,7 +9016,7 @@
     ]
   },
   {
-    "id": "tvrodopi.gr@sd",
+    "id": "tvrodopi.gr",
     "greek": true,
     "primary": {
       "name": "TV Rodopi (1080p)",
@@ -9200,7 +9052,7 @@
     ]
   },
   {
-    "id": "verginatv.gr@sd",
+    "id": "verginatv.gr",
     "greek": true,
     "primary": {
       "name": "Vergina TV (1080p)",
@@ -9236,10 +9088,10 @@
     ]
   },
   {
-    "id": "xplore.gr@sd",
+    "id": "xplore.gr",
     "greek": true,
     "primary": {
-      "name": "Xplore (714p) [Geo-blocked]",
+      "name": "Xplore [Geo-blocked] (1080p)",
       "id": "Xplore.gr@SD",
       "logo": "https://i.imgur.com/8oy62fX.png",
       "greek": true,
@@ -9255,7 +9107,7 @@
     },
     "variants": [
       {
-        "name": "Xplore (714p) [Geo-blocked]",
+        "name": "Xplore [Geo-blocked] (1080p)",
         "id": "Xplore.gr@SD",
         "logo": "https://i.imgur.com/8oy62fX.png",
         "greek": true,
