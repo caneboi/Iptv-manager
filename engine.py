@@ -40,7 +40,7 @@ def probe(row, timeout):
 def group(rows, cfg):
     groups = {}
     for row in rows:
-        key = row["id"].casefold() or row["name"].casefold()
+        key = row["id"].split("@")[0].casefold() or row["name"].casefold()
         groups.setdefault(key,[]).append(row)
     result = []
     for key, variants in sorted(groups.items()):
@@ -76,6 +76,9 @@ def main():
         checked=list(pool.map(lambda row:probe(row,cfg["probe_timeout_seconds"]),unique.values()))
     inventory=group(checked,cfg)
     primary=[g["primary"] for g in inventory if g["primary"]]
+    primary.sort(key=lambda r:(not r["greek"],r["category"],r["name"].casefold()))
+    for r in primary:
+        r["name"]=re.sub(r"\s*\(\d{3,4}p\)","",r["name"])+f' ({r["height"]}p)'
     if not primary:
         raise RuntimeError("No verified channels; refusing to publish empty playlists")
     out=Path("output")
