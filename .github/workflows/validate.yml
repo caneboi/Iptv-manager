@@ -1,0 +1,35 @@
+name: Validate IPTV
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    paths:
+      - engine.py
+      - test_engine.py
+      - config.json
+      - .github/workflows/validate.yml
+permissions:
+  contents: write
+concurrency:
+  group: iptv-validation
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python engine.py
+      - name: Publish playlists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          git diff --cached --quiet || git commit -m "Refresh IPTV inventory and playlists"
+          git push
