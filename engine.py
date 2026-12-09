@@ -1,0 +1,89 @@
+import concurrent.futures
+import json
+import re
+import subprocess
+import urllib.request
+from pathlib import Path
+from fractions import Fraction
+
+def parse(body, source):
+    pending = None
+    for line in body.splitlines():
+        line = line.strip()
+        if line.startswith("#EXTINF:"):
+            parts = re.split(r',(?=(?:[^"]*"[^"]*")*[^"]*$)', line, maxsplit=1)
+            if len(parts) != 2:
+                pending = None
+                continue
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', parts[0]))
+            pending = dict(name=parts[1].strip(), id=attrs.get("tvg-id",""),
+                           logo=attrs.get("tvg-logo",""), greek=source.get("greek",False),
+                           category=source.get("category","Greek national"),
+                           source=source["name"])
+        elif line.startswith(("https://","http://")) and pending:
+            yield dict(pending, url=line)
+            pending = None
+
+def probe(row, timeout):
+    try:
+        p = subprocess.run(["ffprobe","-v","error","-rw_timeout",str(timeout*1000000),
+                            "-select_streams","v","-show_streams","-of","json",row["url"]],
+                           capture_output=True,text=True,timeout=timeout)
+        streams = json.loads(p.stdout)["streams"]
+        v = max(streams,key=lambda s:s.get("height",0))
+        fps = float(Fraction(v.get("avg_frame_rate","0/1"))) if v.get("avg_frame_rate") not in (None,"0/0") else 0
+        return dict(row,status="ok",height=v.get("height",0),width=v.get("width",0),
+                    fps=fps,codec=v.get("codec_name",""),bitrate=int(v.get("bit_rate") or 0))
+    except (ValueError, KeyError, OSError, subprocess.TimeoutExpired, ZeroDivisionError):
+        return dict(row,status="unverified",height=0,fps=0,bitrate=0)
+
+def group(rows, cfg):
+    groups = {}
+    for row in rows:
+        key = row["id"].casefold() or row["name"].casefold()
+        groups.setdefault(key,[]).append(row)
+    result = []
+    for key, variants in sorted(groups.items()):
+        variants.sort(key=lambda x:(x["status"]=="ok",x["height"],x["fps"],x["bitrate"]),reverse=True)
+        greek = any(v["greek"] for v in variants)
+        eligible = [v for v in variants if v["status"]=="ok" and
+                    (v["height"]>=cfg["minimum_height"] or (greek and cfg["keep_greek_below_minimum"]))]
+        result.append(dict(id=key,greek=greek,primary=eligible[0] if eligible else None,variants=variants))
+    return result
+
+def playlist(rows):
+    lines = ["#EXTM3U"]
+    def clean(s):
+        return str(s).replace('"',"").replace("\n","").replace("\r","")
+    for row in rows:
+        lines.extend([f'#EXTINF:-1 tvg-id="{clean(row["id"])}" tvg-logo="{clean(row["logo"])}" group-title="{clean(row["category"])}",{clean(row["name"])}',row["url"]])
+    return "\n".join(lines)+"\n"
+
+def main():
+    cfg=json.loads(Path("config.json").read_text())
+    rows=[]
+    for source in cfg["sources"]:
+        with urllib.request.urlopen(source["url"],timeout=30) as response:
+            body=response.read(10_000_000).decode("utf-8-sig")
+        entries=list(parse(body,source))
+        rows.extend(entries[:source.get("limit",len(entries))])
+    unique={}
+    for row in rows:
+        key=(row["id"] or row["name"],row["url"])
+        if key not in unique or row["greek"]:
+            unique[key]=row
+    with concurrent.futures.ThreadPoolExecutor(max_workers=cfg["workers"]) as pool:
+        checked=list(pool.map(lambda row:probe(row,cfg["probe_timeout_seconds"]),unique.values()))
+    inventory=group(checked,cfg)
+    primary=[g["primary"] for g in inventory if g["primary"]]
+    if not primary:
+        raise RuntimeError("No verified channels; refusing to publish empty playlists")
+    out=Path("output")
+    out.mkdir(exist_ok=True)
+    (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
+    for name, entries in [("main",primary),("fhd",[r for r in primary if r["height"]>=1080]),("uhd",[r for r in primary if r["height"]>=2160])]:
+        (out/(name+".m3u")).write_text(playlist(entries),encoding="utf-8")
+    print(f"Checked {len(checked)} streams; selected {len(primary)} channels")
+
+if __name__=="__main__":
+    main()
