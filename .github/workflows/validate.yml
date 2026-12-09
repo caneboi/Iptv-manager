@@ -8,6 +8,7 @@ on:
       - engine.py
       - test_engine.py
       - config.json
+      - preferences.json
       - index.html
       - .github/workflows/validate.yml
 permissions:
