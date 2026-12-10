@@ -1,6 +1,8 @@
 import concurrent.futures
 import xml.etree.ElementTree as ET
 import datetime
+import gzip
+import io
 import unicodedata
 import json
 import re
@@ -71,6 +73,11 @@ def match_epg(rows, url, greek_only=True):
             data = response.read(30_000_001)
         if len(data) > 30_000_000:
             raise ValueError("Guide too large")
+        if data.startswith(b"\x1f\x8b"):
+            with gzip.GzipFile(fileobj=io.BytesIO(data)) as guide:
+                data = guide.read(30_000_001)
+            if len(data) > 30_000_000:
+                raise ValueError("Expanded guide too large")
         root = ET.fromstring(data)
         now = datetime.datetime.now(datetime.timezone.utc)
         active = set()
@@ -135,7 +142,7 @@ def match_epg(rows, url, greek_only=True):
                 matched += 1
         print(f"EPG: {matched} matched channels, {len(active)} channels with upcoming programmes")
         return url if matched else ""
-    except (OSError, ValueError, ET.ParseError) as e:
+    except (OSError, EOFError, ValueError, ET.ParseError) as e:
         print("EPG unavailable:", e)
         return ""
 
@@ -194,7 +201,7 @@ def main():
     out=Path("output")
     out.mkdir(exist_ok=True)
     epg_url = match_epg(primary, prefs.get("epg_url",""))
-    evaluate_epg_sources(primary, prefs.get("epg_candidates", []))
+    evaluate_epg_sources(primary, prefs.get("epg_candidates", [{"name":"Open-EPG Greece","url":"https://www.open-epg.com/files/greece.xml.gz","greek_only":True},{"name":"EPG.pw UK","url":"https://epg.pw/xmltv/epg_GB.xml.gz","greek_only":False},{"name":"EPG.pw US","url":"https://epg.pw/xmltv/epg_US.xml.gz","greek_only":False}]))
     (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
     for name, entries in [("main",primary),("fhd",[r for r in primary if r["height"]>=1080]),("uhd",[r for r in primary if r["height"]>=2160])]:
         (out/(name+".m3u")).write_text(playlist(entries,epg_url),encoding="utf-8")
