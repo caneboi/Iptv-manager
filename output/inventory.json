@@ -206,23 +206,7 @@
   {
     "id": "13kids.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Kids (1080p)",
-      "id": "13Kids.cl@SD",
-      "logo": "https://i.imgur.com/8WJUbSD.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "CL",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Kids (1080p)",
@@ -232,11 +216,9 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 30.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "CL",
         "languages": []
@@ -246,23 +228,7 @@
   {
     "id": "13realities.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Realities (1080p)",
-      "id": "13Realities.cl@SD",
-      "logo": "https://i.imgur.com/m0SuwMU.png",
-      "greek": false,
-      "category": "Entertainment",
-      "source": "IPTV-org entertainment",
-      "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "CL",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Realities (1080p)",
@@ -272,11 +238,9 @@
         "category": "Entertainment",
         "source": "IPTV-org entertainment",
         "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 30.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "CL",
         "languages": []
@@ -777,7 +741,7 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 1926682,
+      "bitrate": 3897870,
       "country": "LT",
       "languages": []
     },
@@ -795,7 +759,7 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 1926682,
+        "bitrate": 3897870,
         "country": "LT",
         "languages": []
       }
@@ -1080,7 +1044,23 @@
   {
     "id": "360news.ru",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "360° News (1080p)",
+      "id": "360News.ru@SD",
+      "logo": "https://i.imgur.com/YXDeX8q.png",
+      "greek": false,
+      "category": "News",
+      "source": "IPTV-org news",
+      "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
+    },
     "variants": [
       {
         "name": "360° News (1080p)",
@@ -1091,8 +1071,8 @@
         "source": "IPTV-org news",
         "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
         "status": "ok",
-        "height": 360,
-        "width": 640,
+        "height": 1080,
+        "width": 1920,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -1442,19 +1422,37 @@
   {
     "id": "4funtv.pl",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "4 Fun TV [Not 24/7] (1080p)",
+      "id": "4FunTV.pl@SD",
+      "logo": "https://i.imgur.com/rI1wo2l.png",
+      "greek": false,
+      "category": "Music",
+      "source": "IPTV-org music",
+      "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "PL",
+      "languages": []
+    },
     "variants": [
       {
-        "name": "4 Fun TV (288p) [Not 24/7]",
+        "name": "4 Fun TV [Not 24/7] (1080p)",
         "id": "4FunTV.pl@SD",
         "logo": "https://i.imgur.com/rI1wo2l.png",
         "greek": false,
         "category": "Music",
         "source": "IPTV-org music",
         "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
         "bitrate": 0,
         "country": "PL",
         "languages": []
@@ -3468,7 +3466,8 @@
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "digea-sd-5000"
     },
     "variants": [
       {
@@ -3486,7 +3485,8 @@
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "digea-sd-5000"
       }
     ]
   },
@@ -3561,8 +3561,41 @@
   {
     "id": "adrenalinapuratv.us",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "Adrenalina Pura TV Brazil (1080p)",
+      "id": "AdrenalinaPuraTV.us@Brazil",
+      "logo": "https://i.imgur.com/Pvid2iH.png",
+      "greek": false,
+      "category": "Movies & series",
+      "source": "IPTV-org movies",
+      "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 30.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
+    },
     "variants": [
+      {
+        "name": "Adrenalina Pura TV Brazil (1080p)",
+        "id": "AdrenalinaPuraTV.us@Brazil",
+        "logo": "https://i.imgur.com/Pvid2iH.png",
+        "greek": false,
+        "category": "Movies & series",
+        "source": "IPTV-org movies",
+        "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 30.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
+      },
       {
         "name": "Adrenalina Pura TV (720p)",
         "id": "AdrenalinaPuraTV.us@SD",
@@ -3571,23 +3604,6 @@
         "category": "Movies & series",
         "source": "IPTV-org movies",
         "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 30.0,
-        "codec": "h264",
-        "bitrate": 0,
-        "country": "US",
-        "languages": []
-      },
-      {
-        "name": "Adrenalina Pura TV Brazil",
-        "id": "AdrenalinaPuraTV.us@Brazil",
-        "logo": "https://i.imgur.com/Pvid2iH.png",
-        "greek": false,
-        "category": "Movies & series",
-        "source": "IPTV-org movies",
-        "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8",
         "status": "ok",
         "height": 720,
         "width": 1280,
@@ -4054,23 +4070,7 @@
   {
     "id": "afrobeattventertainment.uk",
     "greek": false,
-    "primary": {
-      "name": "Afrobeat TV Entertainment (1080p)",
-      "id": "AfrobeatTVEntertainment.uk@SD",
-      "logo": "https://i.imgur.com/232ndRK.png",
-      "greek": false,
-      "category": "Music",
-      "source": "IPTV-org music",
-      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "UK",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Afrobeat TV Entertainment (1080p)",
@@ -4081,8 +4081,8 @@
         "source": "IPTV-org music",
         "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
         "status": "ok",
-        "height": 1080,
-        "width": 1920,
+        "height": 576,
+        "width": 1024,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -4425,7 +4425,8 @@
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "digea-sd-4910"
     },
     "variants": [
       {
@@ -4443,7 +4444,8 @@
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "digea-sd-4910"
       }
     ]
   },
@@ -4921,37 +4923,19 @@
   {
     "id": "americanhorrors.us",
     "greek": false,
-    "primary": {
-      "name": "American Horrors (1080p)",
-      "id": "AmericanHorrors.us@SD",
-      "logo": "https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png",
-      "greek": false,
-      "category": "Movies & series",
-      "source": "IPTV-org movies",
-      "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 29.97002997002997,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "US",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
-        "name": "American Horrors (1080p)",
+        "name": "American Horrors (480p)",
         "id": "AmericanHorrors.us@SD",
         "logo": "https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png",
         "greek": false,
         "category": "Movies & series",
         "source": "IPTV-org movies",
         "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 29.97002997002997,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "US",
         "languages": []
@@ -5165,23 +5149,7 @@
   {
     "id": "animalplanetlatinamerica.us",
     "greek": false,
-    "primary": {
-      "name": "Animal Planet Latin America HD (1080p)",
-      "id": "AnimalPlanetLatinAmerica.us@HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-      "greek": false,
-      "category": "Documentaries",
-      "source": "IPTV-org documentaries",
-      "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 29.97002997002997,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "US",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Animal Planet Latin America HD (1080p)",
@@ -5192,9 +5160,9 @@
         "source": "IPTV-org documentaries",
         "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
         "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 29.97002997002997,
+        "height": 0,
+        "width": 0,
+        "fps": 0,
         "codec": "h264",
         "bitrate": 0,
         "country": "US",
@@ -5362,19 +5330,37 @@
   {
     "id": "antennaadventure.ru",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "ANTENNA Adventure (1080p)",
+      "id": "ANTENNAAdventure.ru@HD",
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
+      "greek": false,
+      "category": "Movies & series",
+      "source": "IPTV-org movies",
+      "url": "https://live.antenna-tv.com/priklyucheniya/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "RU",
+      "languages": []
+    },
     "variants": [
       {
-        "name": "ANTENNA Adventure",
+        "name": "ANTENNA Adventure (1080p)",
         "id": "ANTENNAAdventure.ru@HD",
         "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
         "greek": false,
         "category": "Movies & series",
         "source": "IPTV-org movies",
         "url": "https://live.antenna-tv.com/priklyucheniya/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
         "bitrate": 0,
         "country": "RU",
         "languages": []
@@ -5418,9 +5404,11 @@
         "category": "Movies & series",
         "source": "IPTV-org movies",
         "url": "https://live.antenna-tv.com/kitay/index.m3u8",
-        "status": "unverified",
-        "height": 0,
+        "status": "ok",
+        "height": 796,
+        "width": 1920,
         "fps": 0,
+        "codec": "h264",
         "bitrate": 0,
         "country": "RU",
         "languages": []
@@ -5476,10 +5464,26 @@
   {
     "id": "archivosforenses.us",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "Archivos Forenses (1080p)",
+      "id": "ArchivosForenses.us@Spain",
+      "logo": "https://i.imgur.com/Pxrl9Ug.png",
+      "greek": false,
+      "category": "Documentaries",
+      "source": "IPTV-org documentaries",
+      "url": "https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 30.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
+    },
     "variants": [
       {
-        "name": "Archivos Forenses",
+        "name": "Archivos Forenses (1080p)",
         "id": "ArchivosForenses.us@Spain",
         "logo": "https://i.imgur.com/Pxrl9Ug.png",
         "greek": false,
@@ -5487,8 +5491,8 @@
         "source": "IPTV-org documentaries",
         "url": "https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
         "status": "ok",
-        "height": 684,
-        "width": 1216,
+        "height": 1080,
+        "width": 1920,
         "fps": 30.0,
         "codec": "h264",
         "bitrate": 0,
@@ -5706,11 +5710,9 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
-        "status": "ok",
-        "height": 720,
-        "width": 1280,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "IL",
         "languages": []
@@ -5720,7 +5722,23 @@
   {
     "id": "as3sporttv.ve",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "AS3 Sport TV (1080p)",
+      "id": "AS3SportTV.ve@SD",
+      "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
+      "greek": false,
+      "category": "Sports",
+      "source": "IPTV-org sports",
+      "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 30.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "VE",
+      "languages": []
+    },
     "variants": [
       {
         "name": "AS3 Sport TV (1080p)",
@@ -5731,8 +5749,8 @@
         "source": "IPTV-org sports",
         "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
         "status": "ok",
-        "height": 480,
-        "width": 854,
+        "height": 1080,
+        "width": 1920,
         "fps": 30.0,
         "codec": "h264",
         "bitrate": 0,
@@ -5744,23 +5762,7 @@
   {
     "id": "asharqdiscovery.sa",
     "greek": false,
-    "primary": {
-      "name": "Asharq Discovery (1080p)",
-      "id": "AsharqDiscovery.sa@SD",
-      "logo": "https://i.imgur.com/Czxi7yk.png",
-      "greek": false,
-      "category": "Documentaries",
-      "source": "IPTV-org documentaries",
-      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "SA",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Asharq Discovery (1080p)",
@@ -5771,8 +5773,8 @@
         "source": "IPTV-org documentaries",
         "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
         "status": "ok",
-        "height": 1080,
-        "width": 1920,
+        "height": 720,
+        "width": 1280,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -8224,9 +8226,10 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 4955594,
+      "bitrate": 5097339,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "ert-sd-ert-cosmos"
     },
     "variants": [
       {
@@ -8242,9 +8245,10 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 4955594,
+        "bitrate": 5097339,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "ert-sd-ert-cosmos"
       }
     ]
   },
@@ -8286,9 +8290,10 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5909244,
+      "bitrate": 5930149,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "ert-sd-ertnews"
     },
     "variants": [
       {
@@ -8304,9 +8309,10 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5909244,
+        "bitrate": 5930149,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "ert-sd-ertnews"
       }
     ]
   },
@@ -8393,37 +8399,19 @@
   {
     "id": "farostv2.gr",
     "greek": true,
-    "primary": {
-      "name": "Faros TV2 [Geo-blocked] (480p)",
-      "id": "FarosTV2.gr@SD",
-      "logo": "https://i.imgur.com/7xtz1Jo.png",
-      "greek": true,
-      "category": "Greek national",
-      "source": "IPTV-org Greece",
-      "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-      "status": "ok",
-      "height": 480,
-      "width": 854,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "GR",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
-        "name": "Faros TV2 [Geo-blocked] (480p)",
+        "name": "Faros TV2 (480p) [Geo-blocked]",
         "id": "FarosTV2.gr@SD",
         "logo": "https://i.imgur.com/7xtz1Jo.png",
         "greek": true,
         "category": "Greek national",
         "source": "IPTV-org Greece",
         "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-        "status": "ok",
-        "height": 480,
-        "width": 854,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "GR",
         "languages": []
@@ -8474,7 +8462,7 @@
     "id": "groovytv.gr",
     "greek": true,
     "primary": {
-      "name": "Groovy TV (720p)",
+      "name": "Groovy TV (694p)",
       "id": "GroovyTV.gr@SD",
       "logo": "https://i.imgur.com/ZYNQuf1.png",
       "greek": true,
@@ -8482,9 +8470,9 @@
       "source": "IPTV-org Greece",
       "url": "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8",
       "status": "ok",
-      "height": 720,
+      "height": 694,
       "width": 1280,
-      "fps": 24.0,
+      "fps": 25.0,
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
@@ -8492,7 +8480,7 @@
     },
     "variants": [
       {
-        "name": "Groovy TV (720p)",
+        "name": "Groovy TV (694p)",
         "id": "GroovyTV.gr@SD",
         "logo": "https://i.imgur.com/ZYNQuf1.png",
         "greek": true,
@@ -8500,9 +8488,9 @@
         "source": "IPTV-org Greece",
         "url": "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8",
         "status": "ok",
-        "height": 720,
+        "height": 694,
         "width": 1280,
-        "fps": 24.0,
+        "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
@@ -8526,7 +8514,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5020560,
+      "bitrate": 5100403,
       "country": "GR",
       "languages": []
     },
@@ -8544,7 +8532,7 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5020560,
+        "bitrate": 5100403,
         "country": "GR",
         "languages": []
       }
@@ -8608,7 +8596,8 @@
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "digea-sd-5010"
     },
     "variants": [
       {
@@ -8626,7 +8615,8 @@
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "digea-sd-5010"
       }
     ]
   },
@@ -8728,7 +8718,8 @@
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "digea-sd-5020"
     },
     "variants": [
       {
@@ -8746,7 +8737,8 @@
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "digea-sd-5020"
       }
     ]
   },
@@ -8957,7 +8949,24 @@
   {
     "id": "naftemporikitv.gr",
     "greek": true,
-    "primary": null,
+    "primary": {
+      "name": "Naftemporiki TV (1080p)",
+      "id": "NaftemporikiTV.gr@HD",
+      "logo": "https://i.imgur.com/9OFdMud.png",
+      "greek": true,
+      "category": "Greek national",
+      "source": "IPTV-org Greece",
+      "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "GR",
+      "languages": [],
+      "epg_id": "digea-sd-4990"
+    },
     "variants": [
       {
         "name": "Naftemporiki TV (1080p)",
@@ -8967,12 +8976,15 @@
         "category": "Greek national",
         "source": "IPTV-org Greece",
         "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
         "bitrate": 0,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "digea-sd-4990"
       }
     ]
   },
@@ -9114,7 +9126,8 @@
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
-      "languages": []
+      "languages": [],
+      "epg_id": "digea-sd-4940"
     },
     "variants": [
       {
@@ -9132,7 +9145,8 @@
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
-        "languages": []
+        "languages": [],
+        "epg_id": "digea-sd-4940"
       }
     ]
   },
@@ -9284,7 +9298,7 @@
     "id": "playtv.gr",
     "greek": true,
     "primary": {
-      "name": "Play TV (Greece) [Not 24/7] (360p)",
+      "name": "Play TV (Greece) [Not 24/7] (536p)",
       "id": "PlayTV.gr@SD",
       "logo": "https://i.imgur.com/JWFOYuD.png",
       "greek": true,
@@ -9292,8 +9306,8 @@
       "source": "IPTV-org Greece",
       "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
       "status": "ok",
-      "height": 360,
-      "width": 640,
+      "height": 536,
+      "width": 1280,
       "fps": 25.0,
       "codec": "h264",
       "bitrate": 0,
@@ -9302,7 +9316,7 @@
     },
     "variants": [
       {
-        "name": "Play TV (Greece) [Not 24/7] (360p)",
+        "name": "Play TV (Greece) [Not 24/7] (536p)",
         "id": "PlayTV.gr@SD",
         "logo": "https://i.imgur.com/JWFOYuD.png",
         "greek": true,
@@ -9310,8 +9324,8 @@
         "source": "IPTV-org Greece",
         "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
         "status": "ok",
-        "height": 360,
-        "width": 640,
+        "height": 536,
+        "width": 1280,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -9398,7 +9412,7 @@
       "status": "ok",
       "height": 720,
       "width": 1280,
-      "fps": 30.0,
+      "fps": 23.976023976023978,
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
@@ -9416,7 +9430,7 @@
         "status": "ok",
         "height": 720,
         "width": 1280,
-        "fps": 30.0,
+        "fps": 23.976023976023978,
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
