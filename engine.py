@@ -111,11 +111,14 @@ def match_epg(rows, url):
                 "openbeyond.gr": ["OPEN", "OPEN BEYOND"],
                 "opentv.gr": ["OPEN", "OPEN BEYOND"],
                 "ert1.gr": ["ERT1", "ΕΡΤ1", "ΕΡΤ 1"],
-                "ert2.gr": ["ERT2", "ΕΡΤ2", "ΕΡΤ 2"],
+                "ert2.gr": ["ERT2", "ΕΡΤ2", "ΕΡΤ 2", "ΕΡΤ2 ΣΠΟΡ"],
                 "ert3.gr": ["ERT3", "ΕΡΤ3", "ΕΡΤ 3"],
                 "ertnews.gr": ["ERT NEWS", "ΕΡΤ NEWS"],
                 "ertworld.gr": ["ERT WORLD", "ΕΡΤ WORLD"],
                 "vouli.gr": ["ΒΟΥΛΗ", "Vouli", "Βουλή Τηλεόραση"],
+                "hellenicparliamenttv.gr": ["ΒΟΥΛΗ TV"],
+
+                "skaitv.gr": ["SKAI"],
                 "maktv.gr": ["ΜΑΚΕΔΟΝΙΑ TV", "MAK TV", "Makedonia TV"],
             }
             keys = [base, base.removesuffix(".gr"), name] + known.get(base.casefold(), [])
