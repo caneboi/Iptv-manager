@@ -1,6 +1,7 @@
 import concurrent.futures
 import xml.etree.ElementTree as ET
 import datetime
+import unicodedata
 import json
 import re
 import subprocess
@@ -58,7 +59,7 @@ def playlist(rows, epg_url=""):
     def clean(s):
         return str(s).replace('"',"").replace("\n","").replace("\r","")
     for row in rows:
-        lines.extend([f'#EXTINF:-1 tvg-id="{clean(row["id"])}" tvg-logo="{clean(row["logo"])}" group-title="{clean(row["category"])}",{clean(row["name"])}',row["url"]])
+        lines.extend([f'#EXTINF:-1 tvg-id="{clean(row.get("epg_id", row["id"]))}" tvg-logo="{clean(row["logo"])}" group-title="{clean(row["category"])}",{clean(row["name"])}',row["url"]])
     return "\n".join(lines)+"\n"
 
 def match_epg(rows, url):
@@ -81,7 +82,10 @@ def match_epg(rows, url):
             except ValueError:
                 continue
         def norm(s):
-            return re.sub(r"[^\w]", "", s.casefold())
+            s = unicodedata.normalize("NFKD", s.casefold())
+            s = "".join(c for c in s if not unicodedata.combining(c))
+            s = re.sub(r"\b(?:hd|sd|fhd|uhd|tv|channel)\b", "", s)
+            return re.sub(r"[^\w]", "", s)
         aliases = {}
         for ch in root.findall("channel"):
             cid = ch.get("id","")
@@ -89,16 +93,36 @@ def match_epg(rows, url):
                 continue
             for name in [cid] + [n.text or "" for n in ch.findall("display-name")]:
                 aliases.setdefault(norm(name),set()).add(cid)
+        print("EPG active guide channels:", [(ch.get("id"), [n.text for n in ch.findall("display-name")]) for ch in root.findall("channel") if ch.get("id") in active])
         matched = 0
         for row in rows:
             if not row["greek"]:
                 continue
             base = row["id"].split("@")[0]
             name = re.sub(r"\s*\(\d{3,4}p\)", "", row["name"])
-            keys = [base, base.removesuffix(".gr"), name]
+            name = re.sub(r"\[[^\]]*\]", "", name).strip()
+            known = {
+                "alphatv.gr": ["Alpha", "ΑΛΦΑ", "Alpha TV"],
+                "ant1.gr": ["ANT1", "ΑΝΤ1", "Antenna"],
+                "starchannel.gr": ["Star", "STAR CHANNEL"],
+                "startv.gr": ["Star", "STAR CHANNEL"],
+                "megatv.gr": ["Mega", "MEGA CHANNEL"],
+                "skai.gr": ["SKAI", "ΣΚΑΪ"],
+                "openbeyond.gr": ["OPEN", "OPEN BEYOND"],
+                "opentv.gr": ["OPEN", "OPEN BEYOND"],
+                "ert1.gr": ["ERT1", "ΕΡΤ1", "ΕΡΤ 1"],
+                "ert2.gr": ["ERT2", "ΕΡΤ2", "ΕΡΤ 2"],
+                "ert3.gr": ["ERT3", "ΕΡΤ3", "ΕΡΤ 3"],
+                "ertnews.gr": ["ERT NEWS", "ΕΡΤ NEWS"],
+                "ertworld.gr": ["ERT WORLD", "ΕΡΤ WORLD"],
+                "vouli.gr": ["ΒΟΥΛΗ", "Vouli", "Βουλή Τηλεόραση"],
+                "maktv.gr": ["ΜΑΚΕΔΟΝΙΑ TV", "MAK TV", "Makedonia TV"],
+            }
+            keys = [base, base.removesuffix(".gr"), name] + known.get(base.casefold(), [])
             candidates = set().union(*(aliases.get(norm(k),set()) for k in keys))
             if len(candidates) == 1:
-                row["id"] = next(iter(candidates))
+                row["epg_id"] = next(iter(candidates))
+                print(f"EPG match: {base} -> {row['epg_id']}")
                 matched += 1
         print(f"EPG: {matched} matched channels, {len(active)} channels with upcoming programmes")
         return url if matched else ""
@@ -147,8 +171,8 @@ def main():
         raise RuntimeError("No verified channels; refusing to publish empty playlists")
     out=Path("output")
     out.mkdir(exist_ok=True)
-    (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
     epg_url = match_epg(primary, prefs.get("epg_url",""))
+    (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
     for name, entries in [("main",primary),("fhd",[r for r in primary if r["height"]>=1080]),("uhd",[r for r in primary if r["height"]>=2160])]:
         (out/(name+".m3u")).write_text(playlist(entries,epg_url),encoding="utf-8")
     print(f"Checked {len(checked)} streams; selected {len(primary)} channels")
