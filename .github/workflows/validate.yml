@@ -12,16 +12,11 @@ on:
       - .github/workflows/validate.yml
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
   group: iptv-validation
   cancel-in-progress: false
 jobs:
   validate:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -52,13 +47,3 @@ jobs:
           git add output/ tv.m3u
           git diff --cached --quiet || git commit -m "Refresh IPTV inventory and playlists"
           git push
-      - name: Stage website
-        run: |
-          mkdir -p site
-          cp index.html tv.m3u site/
-          cp -r output site/
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - uses: actions/deploy-pages@v4
-        id: deployment
