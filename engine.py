@@ -120,6 +120,12 @@ def match_epg(rows, url):
             }
             keys = [base, base.removesuffix(".gr"), name] + known.get(base.casefold(), [])
             candidates = set().union(*(aliases.get(norm(k),set()) for k in keys))
+            # HD and SD simulcasts share the same verified broadcaster code.
+            if len(candidates) == 2:
+                sd = next((x for x in candidates if x.startswith("digea-sd-")), "")
+                hd = next((x for x in candidates if x.startswith("digea-hd-")), "")
+                if sd and hd and sd.removeprefix("digea-sd-") == hd.removeprefix("digea-hd-"):
+                    candidates = {hd if row["height"] >= 720 else sd}
             if len(candidates) == 1:
                 row["epg_id"] = next(iter(candidates))
                 print(f"EPG match: {base} -> {row['epg_id']}")
