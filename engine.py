@@ -1,4 +1,6 @@
 import concurrent.futures
+import xml.etree.ElementTree as ET
+import datetime
 import json
 import re
 import subprocess
@@ -59,6 +61,51 @@ def playlist(rows, epg_url=""):
         lines.extend([f'#EXTINF:-1 tvg-id="{clean(row["id"])}" tvg-logo="{clean(row["logo"])}" group-title="{clean(row["category"])}",{clean(row["name"])}',row["url"]])
     return "\n".join(lines)+"\n"
 
+def match_epg(rows, url):
+    if not url:
+        return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent":"IPTV-Manager/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as response:
+            data = response.read(30_000_001)
+        if len(data) > 30_000_000:
+            raise ValueError("Guide too large")
+        root = ET.fromstring(data)
+        now = datetime.datetime.now(datetime.timezone.utc)
+        active = set()
+        for p in root.findall("programme"):
+            try:
+                stop = datetime.datetime.strptime(p.get("stop",""), "%Y%m%d%H%M%S %z")
+                if stop > now:
+                    active.add(p.get("channel"))
+            except ValueError:
+                continue
+        def norm(s):
+            return re.sub(r"[^\w]", "", s.casefold())
+        aliases = {}
+        for ch in root.findall("channel"):
+            cid = ch.get("id","")
+            if cid not in active:
+                continue
+            for name in [cid] + [n.text or "" for n in ch.findall("display-name")]:
+                aliases.setdefault(norm(name),set()).add(cid)
+        matched = 0
+        for row in rows:
+            if not row["greek"]:
+                continue
+            base = row["id"].split("@")[0]
+            name = re.sub(r"\s*\(\d{3,4}p\)", "", row["name"])
+            keys = [base, base.removesuffix(".gr"), name]
+            candidates = set().union(*(aliases.get(norm(k),set()) for k in keys))
+            if len(candidates) == 1:
+                row["id"] = next(iter(candidates))
+                matched += 1
+        print(f"EPG: {matched} matched channels, {len(active)} channels with upcoming programmes")
+        return url if matched else ""
+    except (OSError, ValueError, ET.ParseError) as e:
+        print("EPG unavailable:", e)
+        return ""
+
 def main():
     cfg=json.loads(Path("config.json").read_text())
     prefs=json.loads(Path("preferences.json").read_text())
@@ -101,8 +148,9 @@ def main():
     out=Path("output")
     out.mkdir(exist_ok=True)
     (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
+    epg_url = match_epg(primary, prefs.get("epg_url",""))
     for name, entries in [("main",primary),("fhd",[r for r in primary if r["height"]>=1080]),("uhd",[r for r in primary if r["height"]>=2160])]:
-        (out/(name+".m3u")).write_text(playlist(entries,prefs.get("epg_url","")),encoding="utf-8")
+        (out/(name+".m3u")).write_text(playlist(entries,epg_url),encoding="utf-8")
     print(f"Checked {len(checked)} streams; selected {len(primary)} channels")
 
 if __name__=="__main__":
