@@ -11,12 +11,14 @@ on:
       - preferences.json
       - .github/workflows/validate.yml
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: iptv-validation
   cancel-in-progress: false
 jobs:
   validate:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -25,9 +27,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest -v
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: python engine.py
+      - if: github.ref == 'refs/heads/main'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - if: github.ref == 'refs/heads/main'
+        run: python engine.py
       - name: Protect last working playlist
+        if: github.ref == 'refs/heads/main'
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -40,6 +45,7 @@ jobs:
           print(f'Playlist protection passed: {new} channels versus {old} previously')
           PY
       - name: Publish playlists
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
