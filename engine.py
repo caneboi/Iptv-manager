@@ -62,7 +62,7 @@ def playlist(rows, epg_url=""):
         lines.extend([f'#EXTINF:-1 tvg-id="{clean(row.get("epg_id", row["id"]))}" tvg-logo="{clean(row["logo"])}" group-title="{clean(row["category"])}",{clean(row["name"])}',row["url"]])
     return "\n".join(lines)+"\n"
 
-def match_epg(rows, url):
+def match_epg(rows, url, greek_only=True):
     if not url:
         return ""
     try:
@@ -96,7 +96,7 @@ def match_epg(rows, url):
         print("EPG active guide channels:", [(ch.get("id"), [n.text for n in ch.findall("display-name")]) for ch in root.findall("channel") if ch.get("id") in active])
         matched = 0
         for row in rows:
-            if not row["greek"]:
+            if greek_only and not row["greek"]:
                 continue
             base = row["id"].split("@")[0]
             name = re.sub(r"\s*\(\d{3,4}p\)", "", row["name"])
@@ -138,6 +138,19 @@ def match_epg(rows, url):
     except (OSError, ValueError, ET.ParseError) as e:
         print("EPG unavailable:", e)
         return ""
+
+def evaluate_epg_sources(rows, sources):
+    """Probe candidate guides without publishing or changing production IDs."""
+    for source in sources:
+        if not source.get("url", "").startswith("https://"):
+            continue
+        copies = [dict(r) for r in rows]
+        for row in copies:
+            row.pop("epg_id", None)
+        match_epg(copies, source["url"], greek_only=source.get("greek_only", True))
+        matches = [r["id"] for r in copies if r.get("epg_id")]
+        print(f"EPG candidate {source.get('name', 'unnamed')}: {len(matches)} matches; redistribution approved={source.get('redistribution_approved', False)}")
+        print("EPG candidate matched IDs:", matches)
 
 def main():
     cfg=json.loads(Path("config.json").read_text())
@@ -181,6 +194,7 @@ def main():
     out=Path("output")
     out.mkdir(exist_ok=True)
     epg_url = match_epg(primary, prefs.get("epg_url",""))
+    evaluate_epg_sources(primary, prefs.get("epg_candidates", []))
     (out/"inventory.json").write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
     for name, entries in [("main",primary),("fhd",[r for r in primary if r["height"]>=1080]),("uhd",[r for r in primary if r["height"]>=2160])]:
         (out/(name+".m3u")).write_text(playlist(entries,epg_url),encoding="utf-8")
