@@ -9,7 +9,6 @@ on:
       - test_engine.py
       - config.json
       - preferences.json
-      - index.html
       - .github/workflows/validate.yml
 permissions:
   contents: write
@@ -33,6 +32,18 @@ jobs:
       - run: python -m unittest -v
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: python engine.py
+      - name: Protect last working playlist
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          def count(path):
+              return sum(line.startswith('#EXTINF:') for line in Path(path).read_text().splitlines())
+          new = count('output/main.m3u')
+          old = count('tv.m3u') if Path('tv.m3u').exists() else 0
+          if new == 0 or new < old * 0.7:
+              raise SystemExit(f'Refusing to publish: {new} channels versus {old} previously')
+          print(f'Playlist protection passed: {new} channels versus {old} previously')
+          PY
       - name: Publish playlists
         run: |
           git config user.name "github-actions[bot]"
