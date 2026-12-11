@@ -112,7 +112,6 @@ def match_epg(rows, url, greek_only=True):
                 "alphatv.gr": ["Alpha", "ΑΛΦΑ", "Alpha TV"],
                 "ant1.gr": ["ANT1", "ΑΝΤ1", "Antenna"],
                 "starchannel.gr": ["Star", "STAR CHANNEL"],
-                "startv.gr": ["Star", "STAR CHANNEL"],
                 "megatv.gr": ["Mega", "MEGA CHANNEL"],
                 "skai.gr": ["SKAI", "ΣΚΑΪ"],
                 "openbeyond.gr": ["OPEN", "OPEN BEYOND"],
@@ -174,6 +173,18 @@ def main():
             body=response.read(10_000_000).decode("utf-8-sig")
         entries=list(parse(body,source))
         rows.extend(entries[:source.get("limit",len(entries))])
+    # Broadcaster/CDN candidates: publish only after the normal stream probe.
+    for cid, name, url in [
+        ("ERT1.gr", "ERT1", "https://ertflix.s.llnwi.net/ertlive/ert1/default/index.m3u8"),
+        ("ERT2.gr", "ERT2 Sport", "https://ertflix.s.llnwi.net/ertlive/ert2/default/index.m3u8"),
+        ("ERT3.gr", "ERT3", "https://ertflix.s.llnwi.net/ertlive/ert3/default/index.m3u8"),
+        ("MegaTV.gr", "MEGA", "https://vod.megatv.com/live/megachannel/playlist.m3u8"),
+        ("ANT1.gr", "ANT1", "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8"),
+        ("MakTV.gr", "Makedonia TV", "https://live.makedoniatv.gr/makedonia/live/playlist.m3u8"),
+        ("SkaiTV.gr", "Skai TV", "https://stream.skai.gr/hls/skai.m3u8"),
+        ("OpenTV.gr", "Open TV", "https://stream.open.tv/open/live/playlist.m3u8"),
+    ]:
+        rows.append(dict(id=cid,name=name,url=url,logo="",greek=True,category="Greek national",source="Broadcaster endpoint candidate"))
     unique={}
     for row in rows:
         key=(row["id"] or row["name"],row["url"])
