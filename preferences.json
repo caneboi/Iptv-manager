@@ -1,4 +1,26 @@
 {
   "excluded_ids": [],
-  "epg_url": "https://github.com/chrisliatas/greek-xmltv/releases/latest/download/grxmltv_nat_el.xml"
+  "epg_url": "https://github.com/chrisliatas/greek-xmltv/releases/latest/download/grxmltv_nat_el.xml",
+  "epg_candidates": [
+    {
+      "name": "Greek TV App Greece and Cyprus",
+      "url": "https://ext.greektv.app/epg/epg.xml.gz",
+      "greek_only": true
+    },
+    {
+      "name": "Open-EPG Greece",
+      "url": "https://www.open-epg.com/files/greece.xml.gz",
+      "greek_only": true
+    },
+    {
+      "name": "EPG.pw UK",
+      "url": "https://epg.pw/xmltv/epg_GB.xml.gz",
+      "greek_only": false
+    },
+    {
+      "name": "EPG.pw US",
+      "url": "https://epg.pw/xmltv/epg_US.xml.gz",
+      "greek_only": false
+    }
+  ]
 }
