@@ -109,7 +109,7 @@
         "status": "ok",
         "height": 480,
         "width": 528,
-        "fps": 29.97002997002997,
+        "fps": 28.416666666666668,
         "codec": "h264",
         "bitrate": 0,
         "country": "VE",
@@ -166,23 +166,7 @@
   {
     "id": "13festival.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Festival (1080p)",
-      "id": "13Festival.cl@SD",
-      "logo": "https://i.imgur.com/Ymk6j5o.png",
-      "greek": false,
-      "category": "Music",
-      "source": "IPTV-org music",
-      "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 29.97002997002997,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "CL",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Festival (1080p)",
@@ -192,11 +176,9 @@
         "category": "Music",
         "source": "IPTV-org music",
         "url": "https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 29.97002997002997,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "CL",
         "languages": []
@@ -206,23 +188,7 @@
   {
     "id": "13kids.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Kids (1080p)",
-      "id": "13Kids.cl@SD",
-      "logo": "https://i.imgur.com/8WJUbSD.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "CL",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Kids (1080p)",
@@ -232,11 +198,9 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 30.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "CL",
         "languages": []
@@ -246,23 +210,7 @@
   {
     "id": "13realities.cl",
     "greek": false,
-    "primary": {
-      "name": "13 Realities (1080p)",
-      "id": "13Realities.cl@SD",
-      "logo": "https://i.imgur.com/m0SuwMU.png",
-      "greek": false,
-      "category": "Entertainment",
-      "source": "IPTV-org entertainment",
-      "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "CL",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "13 Realities (1080p)",
@@ -272,11 +220,9 @@
         "category": "Entertainment",
         "source": "IPTV-org entertainment",
         "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 30.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "CL",
         "languages": []
@@ -777,7 +723,7 @@
       "width": 1920,
       "fps": 50.0,
       "codec": "h264",
-      "bitrate": 3739620,
+      "bitrate": 1980108,
       "country": "LT",
       "languages": []
     },
@@ -795,7 +741,7 @@
         "width": 1920,
         "fps": 50.0,
         "codec": "h264",
-        "bitrate": 3739620,
+        "bitrate": 1980108,
         "country": "LT",
         "languages": []
       }
@@ -979,7 +925,7 @@
         "status": "ok",
         "height": 720,
         "width": 1280,
-        "fps": 25.0,
+        "fps": 29.97002997002997,
         "codec": "h264",
         "bitrate": 0,
         "country": "US",
@@ -2973,7 +2919,7 @@
         "width": 1024,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 1480218,
+        "bitrate": 1384308,
         "country": "UK",
         "languages": []
       }
@@ -3374,7 +3320,7 @@
       "status": "ok",
       "height": 576,
       "width": 720,
-      "fps": 25.0,
+      "fps": 0,
       "codec": "h264",
       "bitrate": 0,
       "country": "GR",
@@ -3392,7 +3338,7 @@
         "status": "ok",
         "height": 576,
         "width": 720,
-        "fps": 25.0,
+        "fps": 0,
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
@@ -3604,6 +3550,23 @@
     "primary": null,
     "variants": [
       {
+        "name": "Adrenalina Pura TV (720p)",
+        "id": "AdrenalinaPuraTV.us@SD",
+        "logo": "https://i.imgur.com/Pvid2iH.png",
+        "greek": false,
+        "category": "Movies & series",
+        "source": "IPTV-org movies",
+        "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
+        "status": "ok",
+        "height": 720,
+        "width": 1280,
+        "fps": 30.0,
+        "codec": "h264",
+        "bitrate": 0,
+        "country": "US",
+        "languages": []
+      },
+      {
         "name": "Adrenalina Pura TV Brazil",
         "id": "AdrenalinaPuraTV.us@Brazil",
         "logo": "https://i.imgur.com/Pvid2iH.png",
@@ -3615,23 +3578,6 @@
         "height": 720,
         "width": 1280,
         "fps": 0,
-        "codec": "h264",
-        "bitrate": 0,
-        "country": "US",
-        "languages": []
-      },
-      {
-        "name": "Adrenalina Pura TV (720p)",
-        "id": "AdrenalinaPuraTV.us@SD",
-        "logo": "https://i.imgur.com/Pvid2iH.png",
-        "greek": false,
-        "category": "Movies & series",
-        "source": "IPTV-org movies",
-        "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
-        "status": "ok",
-        "height": 684,
-        "width": 1216,
-        "fps": 30.0,
         "codec": "h264",
         "bitrate": 0,
         "country": "US",
@@ -4094,7 +4040,23 @@
   {
     "id": "afrobeattventertainment.uk",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "Afrobeat TV Entertainment (1080p)",
+      "id": "AfrobeatTVEntertainment.uk@SD",
+      "logo": "https://i.imgur.com/232ndRK.png",
+      "greek": false,
+      "category": "Music",
+      "source": "IPTV-org music",
+      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "UK",
+      "languages": []
+    },
     "variants": [
       {
         "name": "Afrobeat TV Entertainment (1080p)",
@@ -4105,8 +4067,8 @@
         "source": "IPTV-org music",
         "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
         "status": "ok",
-        "height": 720,
-        "width": 1280,
+        "height": 1080,
+        "width": 1920,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -4158,7 +4120,23 @@
   {
     "id": "ahaber.tr",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "A Haber (1080p)",
+      "id": "AHaber.tr@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+      "greek": false,
+      "category": "News",
+      "source": "IPTV-org news",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "TR",
+      "languages": []
+    },
     "variants": [
       {
         "name": "A Haber (1080p)",
@@ -4168,9 +4146,11 @@
         "category": "News",
         "source": "IPTV-org news",
         "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
         "bitrate": 0,
         "country": "TR",
         "languages": []
@@ -4761,11 +4741,9 @@
         "category": "Movies & series",
         "source": "IPTV-org movies",
         "url": "http://212.70.131.37:8000/play/a05k",
-        "status": "ok",
-        "height": 576,
-        "width": 720,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "UK",
         "languages": []
@@ -4976,9 +4954,11 @@
         "category": "Movies & series",
         "source": "IPTV-org movies",
         "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 480,
+        "width": 720,
+        "fps": 29.97002997002997,
+        "codec": "h264",
         "bitrate": 0,
         "country": "US",
         "languages": []
@@ -5311,6 +5291,21 @@
         "bitrate": 0,
         "country": "GR",
         "languages": []
+      },
+      {
+        "id": "ANT1.gr",
+        "name": "ANT1",
+        "url": "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -5376,7 +5371,7 @@
       "status": "ok",
       "height": 1080,
       "width": 1920,
-      "fps": 23.976023976023978,
+      "fps": 24.0,
       "codec": "h264",
       "bitrate": 0,
       "country": "RU",
@@ -5394,7 +5389,7 @@
         "status": "ok",
         "height": 1080,
         "width": 1920,
-        "fps": 23.976023976023978,
+        "fps": 24.0,
         "codec": "h264",
         "bitrate": 0,
         "country": "RU",
@@ -5486,8 +5481,8 @@
         "source": "IPTV-org documentaries",
         "url": "https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
         "status": "ok",
-        "height": 720,
-        "width": 1280,
+        "height": 684,
+        "width": 1216,
         "fps": 30.0,
         "codec": "h264",
         "bitrate": 0,
@@ -5759,7 +5754,23 @@
   {
     "id": "asharqdiscovery.sa",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "Asharq Discovery (1080p)",
+      "id": "AsharqDiscovery.sa@SD",
+      "logo": "https://i.imgur.com/Czxi7yk.png",
+      "greek": false,
+      "category": "Documentaries",
+      "source": "IPTV-org documentaries",
+      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "SA",
+      "languages": []
+    },
     "variants": [
       {
         "name": "Asharq Discovery (1080p)",
@@ -5770,8 +5781,8 @@
         "source": "IPTV-org documentaries",
         "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
         "status": "ok",
-        "height": 720,
-        "width": 1280,
+        "height": 1080,
+        "width": 1920,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -5807,7 +5818,23 @@
   {
     "id": "aspor.tr",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "A Spor SD (1080p)",
+      "id": "ASpor.tr@SD",
+      "logo": "https://i.imgur.com/ZhkZzLf.png",
+      "greek": false,
+      "category": "Sports",
+      "source": "IPTV-org sports",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "TR",
+      "languages": []
+    },
     "variants": [
       {
         "name": "A Spor SD (1080p)",
@@ -5817,9 +5844,11 @@
         "category": "Sports",
         "source": "IPTV-org sports",
         "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
-        "status": "unverified",
-        "height": 0,
-        "fps": 0,
+        "status": "ok",
+        "height": 1080,
+        "width": 1920,
+        "fps": 25.0,
+        "codec": "h264",
         "bitrate": 0,
         "country": "TR",
         "languages": []
@@ -6035,26 +6064,10 @@
   {
     "id": "avatar.de",
     "greek": false,
-    "primary": {
-      "name": "Avatar (Germany) (1080p)",
-      "id": "Avatar.de@GB",
-      "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 30.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "DE",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
-        "name": "Avatar (Germany) (1080p)",
+        "name": "Avatar (Germany)",
         "id": "Avatar.de@GB",
         "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
         "greek": false,
@@ -6062,8 +6075,8 @@
         "source": "IPTV-org kids",
         "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8",
         "status": "ok",
-        "height": 1080,
-        "width": 1920,
+        "height": 684,
+        "width": 1216,
         "fps": 30.0,
         "codec": "h264",
         "bitrate": 0,
@@ -6213,10 +6226,26 @@
   {
     "id": "babyfirst.us",
     "greek": false,
-    "primary": null,
+    "primary": {
+      "name": "BabyFirst (1080p)",
+      "id": "BabyFirst.us@US",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "greek": false,
+      "category": "Children",
+      "source": "IPTV-org kids",
+      "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+      "status": "ok",
+      "height": 1080,
+      "width": 1920,
+      "fps": 25.0,
+      "codec": "h264",
+      "bitrate": 0,
+      "country": "US",
+      "languages": []
+    },
     "variants": [
       {
-        "name": "BabyFirst (720p)",
+        "name": "BabyFirst (1080p)",
         "id": "BabyFirst.us@US",
         "logo": "https://i.imgur.com/WxLHBwu.png",
         "greek": false,
@@ -6224,8 +6253,8 @@
         "source": "IPTV-org kids",
         "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
         "status": "ok",
-        "height": 540,
-        "width": 960,
+        "height": 1080,
+        "width": 1920,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -6478,23 +6507,7 @@
   {
     "id": "balapaninternational.kz",
     "greek": false,
-    "primary": {
-      "name": "Balapan International (1080p)",
-      "id": "BalapanInternational.kz@SD",
-      "logo": "https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png",
-      "greek": false,
-      "category": "Children",
-      "source": "IPTV-org kids",
-      "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-      "status": "ok",
-      "height": 1080,
-      "width": 1920,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "KZ",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
         "name": "Balapan International (1080p)",
@@ -6504,11 +6517,9 @@
         "category": "Children",
         "source": "IPTV-org kids",
         "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-        "status": "ok",
-        "height": 1080,
-        "width": 1920,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "KZ",
         "languages": []
@@ -8224,6 +8235,72 @@
     ]
   },
   {
+    "id": "ert1.gr",
+    "greek": true,
+    "primary": null,
+    "variants": [
+      {
+        "id": "ERT1.gr",
+        "name": "ERT1",
+        "url": "https://ertflix.s.llnwi.net/ertlive/ert1/default/index.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
+      }
+    ]
+  },
+  {
+    "id": "ert2.gr",
+    "greek": true,
+    "primary": null,
+    "variants": [
+      {
+        "id": "ERT2.gr",
+        "name": "ERT2 Sport",
+        "url": "https://ertflix.s.llnwi.net/ertlive/ert2/default/index.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
+      }
+    ]
+  },
+  {
+    "id": "ert3.gr",
+    "greek": true,
+    "primary": null,
+    "variants": [
+      {
+        "id": "ERT3.gr",
+        "name": "ERT3",
+        "url": "https://ertflix.s.llnwi.net/ertlive/ert3/default/index.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
+      }
+    ]
+  },
+  {
     "id": "ertcosmos.gr",
     "greek": true,
     "primary": {
@@ -8239,7 +8316,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5120714,
+      "bitrate": 4997507,
       "country": "GR",
       "languages": [],
       "epg_id": "ert-sd-ert-cosmos"
@@ -8258,7 +8335,7 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5120714,
+        "bitrate": 4997507,
         "country": "GR",
         "languages": [],
         "epg_id": "ert-sd-ert-cosmos"
@@ -8303,7 +8380,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 5901196,
+      "bitrate": 5960961,
       "country": "GR",
       "languages": [],
       "epg_id": "ert-sd-ertnews"
@@ -8322,7 +8399,7 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 5901196,
+        "bitrate": 5960961,
         "country": "GR",
         "languages": [],
         "epg_id": "ert-sd-ertnews"
@@ -8412,37 +8489,19 @@
   {
     "id": "farostv2.gr",
     "greek": true,
-    "primary": {
-      "name": "Faros TV2 [Geo-blocked] (480p)",
-      "id": "FarosTV2.gr@SD",
-      "logo": "https://i.imgur.com/7xtz1Jo.png",
-      "greek": true,
-      "category": "Greek national",
-      "source": "IPTV-org Greece",
-      "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-      "status": "ok",
-      "height": 480,
-      "width": 854,
-      "fps": 25.0,
-      "codec": "h264",
-      "bitrate": 0,
-      "country": "GR",
-      "languages": []
-    },
+    "primary": null,
     "variants": [
       {
-        "name": "Faros TV2 [Geo-blocked] (480p)",
+        "name": "Faros TV2 (480p) [Geo-blocked]",
         "id": "FarosTV2.gr@SD",
         "logo": "https://i.imgur.com/7xtz1Jo.png",
         "greek": true,
         "category": "Greek national",
         "source": "IPTV-org Greece",
         "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
-        "status": "ok",
-        "height": 480,
-        "width": 854,
-        "fps": 25.0,
-        "codec": "h264",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
         "bitrate": 0,
         "country": "GR",
         "languages": []
@@ -8545,7 +8604,7 @@
       "width": 1920,
       "fps": 25.0,
       "codec": "h264",
-      "bitrate": 4966071,
+      "bitrate": 4975518,
       "country": "GR",
       "languages": [],
       "epg_id": "ert-sd-vouli-tv"
@@ -8564,7 +8623,7 @@
         "width": 1920,
         "fps": 25.0,
         "codec": "h264",
-        "bitrate": 4966071,
+        "bitrate": 4975518,
         "country": "GR",
         "languages": [],
         "epg_id": "ert-sd-vouli-tv"
@@ -8878,6 +8937,28 @@
     ]
   },
   {
+    "id": "maktv.gr",
+    "greek": true,
+    "primary": null,
+    "variants": [
+      {
+        "id": "MakTV.gr",
+        "name": "Makedonia TV",
+        "url": "https://live.makedoniatv.gr/makedonia/live/playlist.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "",
+        "languages": []
+      }
+    ]
+  },
+  {
     "id": "meganews.gr",
     "greek": true,
     "primary": {
@@ -8913,6 +8994,28 @@
         "codec": "h264",
         "bitrate": 0,
         "country": "GR",
+        "languages": []
+      }
+    ]
+  },
+  {
+    "id": "megatv.gr",
+    "greek": true,
+    "primary": null,
+    "variants": [
+      {
+        "id": "MegaTV.gr",
+        "name": "MEGA",
+        "url": "https://vod.megatv.com/live/megachannel/playlist.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "",
         "languages": []
       }
     ]
@@ -9007,7 +9110,7 @@
     "id": "neatv.gr",
     "greek": true,
     "primary": {
-      "name": "Nea TV (480p)",
+      "name": "Nea TV (1080p)",
       "id": "NeaTV.gr@SD",
       "logo": "https://i.imgur.com/nvNW8G7.png",
       "greek": true,
@@ -9015,8 +9118,8 @@
       "source": "IPTV-org Greece",
       "url": "https://live.neatv.gr:8888/hls/neatv.m3u8",
       "status": "ok",
-      "height": 480,
-      "width": 854,
+      "height": 1080,
+      "width": 1920,
       "fps": 25.0,
       "codec": "h264",
       "bitrate": 0,
@@ -9025,7 +9128,7 @@
     },
     "variants": [
       {
-        "name": "Nea TV (480p)",
+        "name": "Nea TV (1080p)",
         "id": "NeaTV.gr@SD",
         "logo": "https://i.imgur.com/nvNW8G7.png",
         "greek": true,
@@ -9033,8 +9136,8 @@
         "source": "IPTV-org Greece",
         "url": "https://live.neatv.gr:8888/hls/neatv.m3u8",
         "status": "ok",
-        "height": 480,
-        "width": 854,
+        "height": 1080,
+        "width": 1920,
         "fps": 25.0,
         "codec": "h264",
         "bitrate": 0,
@@ -9228,6 +9331,21 @@
         "country": "GR",
         "languages": [],
         "epg_id": "digea-hd-3400"
+      },
+      {
+        "id": "OpenTV.gr",
+        "name": "Open TV",
+        "url": "https://stream.open.tv/open/live/playlist.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
@@ -9499,7 +9617,7 @@
     "id": "reloadplay.gr",
     "greek": true,
     "primary": {
-      "name": "Reload Play (676p)",
+      "name": "Reload Play (720p)",
       "id": "ReloadPlay.gr@SD",
       "logo": "https://i.imgur.com/TZUsA2W.jpg",
       "greek": true,
@@ -9507,7 +9625,7 @@
       "source": "IPTV-org Greece",
       "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
       "status": "ok",
-      "height": 676,
+      "height": 720,
       "width": 1280,
       "fps": 25.0,
       "codec": "h264",
@@ -9517,7 +9635,7 @@
     },
     "variants": [
       {
-        "name": "Reload Play (676p)",
+        "name": "Reload Play (720p)",
         "id": "ReloadPlay.gr@SD",
         "logo": "https://i.imgur.com/TZUsA2W.jpg",
         "greek": true,
@@ -9525,7 +9643,7 @@
         "source": "IPTV-org Greece",
         "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
         "status": "ok",
-        "height": 676,
+        "height": 720,
         "width": 1280,
         "fps": 25.0,
         "codec": "h264",
@@ -9596,6 +9714,21 @@
         "country": "GR",
         "languages": [],
         "epg_id": "digea-hd-3200"
+      },
+      {
+        "id": "SkaiTV.gr",
+        "name": "Skai TV",
+        "url": "https://stream.skai.gr/hls/skai.m3u8",
+        "logo": "",
+        "greek": true,
+        "category": "Greek national",
+        "source": "Broadcaster endpoint candidate",
+        "status": "unverified",
+        "height": 0,
+        "fps": 0,
+        "bitrate": 0,
+        "country": "GR",
+        "languages": []
       }
     ]
   },
